@@ -17,7 +17,7 @@
           executableHaskellDepends = with hs; [
             base aeson bytestring containers cryptohash-sha256 directory filelock filepath
             http-types optparse-applicative process temporary text unix wai warp
-            http-media servant servant-server
+            http-media servant servant-server commonmark lens servant-docs
           ];
           license = [ ];
         };

@@ -10,6 +10,7 @@ import qualified Data.ByteString as BS
 import qualified Data.ByteString.Char8 as B
 import Data.List (nub)
 import qualified Data.Text as T
+import Docs (docsPage)
 import Engine
 import Network.HTTP.Types
 import Network.Wai
@@ -61,7 +62,7 @@ loopbackOnly port app req respond
 
 errorFormatters :: ErrorFormatters
 errorFormatters = defaultErrorFormatters
-  { notFoundErrorFormatter = const (plainError status404 "not found")
+  { notFoundErrorFormatter = const (plainError status404 "not found; see /docs for the URL grammar")
   , urlParseErrorFormatter = \_ _ msg -> plainError status400 msg
   }
 
@@ -84,8 +85,8 @@ fileSource :: FilePath -> SourceIO BS.ByteString
 fileSource path = S.SourceT $ \k -> withFile path ReadMode $ \h ->
   k (S.fromActionStep BS.null (BS.hGetSome h 65536))
 
-server :: Engine -> Int -> Server Api
-server engine port = pure (addHeader NoStore Ok) :<|> (snapshot :<|> recipe)
+server :: Engine -> Int -> DocPage -> Server Api
+server engine port docs = pure (addHeader NoStore Ok) :<|> pure docs :<|> (snapshot :<|> recipe)
   where
     snapshot (SnapshotId key) = immutable key Archive :<|> immutable key Manifest
     immutable key f = do
@@ -129,7 +130,8 @@ main = do
   unless (length entries == length (nub (map fst entries))) (die "duplicate repository alias")
   void (setFileCreationMask 0o077)
   cacheDir <- maybe defaultCache makeAbsolute cache
+  docs <- either (die . ("could not render /docs: " ++)) pure docsPage
   engine <- newEngine cacheDir entries
   hPutStrLn stderr ("treeweave listening on http://127.0.0.1:" ++ show port ++ " (cache " ++ cacheDir ++ ")")
   runSettings (setHost "127.0.0.1" $ setPort port $ setTimeout 7200 defaultSettings)
-    (loopbackOnly port (serveWithContext (Proxy :: Proxy Api) (errorFormatters :. EmptyContext) (server engine port)))
+    (loopbackOnly port (serveWithContext (Proxy :: Proxy Api) (errorFormatters :. EmptyContext) (server engine port docs)))

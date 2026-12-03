@@ -1,0 +1,4 @@
+warning: Git tree '/home/jhhuh/Sync/proj/treeweave' is dirty
+treeweave listening on http://127.0.0.1:41515 (cache /tmp/nix-shell.3fkXsM/tmp1cj193sx/cache)
+treeweave listening on http://127.0.0.1:41515 (cache /tmp/nix-shell.3fkXsM/tmp1cj193sx/cache)
+Passed composition, Git tree, conflict, concurrency, moving-ref and restart checks.

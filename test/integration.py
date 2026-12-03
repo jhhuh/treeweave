@@ -145,6 +145,14 @@ def wire_checks(base, port, url, pinned):
     for u in [base + "/foo", base + "/v1/repo/fixture/base/channel"]:
         code, headers, body = fetch(u)
         assert code == 404 and headers["Content-Type"] == "text/plain; charset=utf-8", (u, code, body)
+        assert b"/docs" in body, body
+    code, headers, page = fetch(base + "/docs")
+    assert code == 200 and headers["Content-Type"] == "text/html;charset=utf-8", (code, dict(headers))
+    page = page.decode()
+    for needle in ["/health", "/v1/snapshots/", "/v1/SOURCE/base/REV", "source.tar.gz", "recipe.json",
+                   "pick/REV", "delta/OLD/TIP", "rebase/OLD/TIP", "pr-delta/N", "from/SOURCE/OP",
+                   "no-cache", "public, max-age=31536000, immutable", "Content-Length"]:
+        assert needle in page, needle
 
 
 def nix(args, store, cache, **opts):
