@@ -7,8 +7,8 @@ in {
   options.services.treeweave = common.options;
 
   config = lib.mkIf cfg.enable {
-    # A fixed user, not DynamicUser: Git refuses to fetch from local repositories
-    # owned by another user, so local aliases need an owner or group to share.
+    # A fixed user, not DynamicUser, so local repositories can grant it access
+    # by owner or group.
     users.users.treeweave = { isSystemUser = true; group = "treeweave"; };
     users.groups.treeweave = { };
 

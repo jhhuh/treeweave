@@ -33,3 +33,10 @@
 - Correction: the plan expected the VM tests to run under QEMU TCG because the sandbox has no /dev/kvm. In fact the sandbox's nix uses the host daemon, which has KVM: the NixOS test script ran in 18 s and the HM test in 14 s.
 - Mistake: commit a289bb4 ("Add project skills…") also picked up the staged NixOS module, common.nix, its test and the flake.nix wiring. It was already pushed to servant-api, so I left it rather than force-push without approval. Logged in 81b62fe's message.
 - Verified: both VM tests pass (logs/nixos_module_test.log, logs/home_manager_module_test.log); each fetches /health, a composed tarball from a local alias repo, and /docs.
+
+## 2026-12-04T07:24+09:00 — correction: repo ownership claim; error-body wording
+
+- The claim recorded above ("Git refuses to fetch from local repos owned by another user", used to justify the fixed user over DynamicUser) was never tested and is wrong for the tested case. In the NixOS VM, a root-owned, world-readable repo was served with 200 by the `treeweave` user (Git 2.54, shallow fetch). The VM test now asserts this. README, module comment and test comments were corrected. The fixed user stays: local repos can grant it access by owner or group, which a dynamic UID cannot receive.
+- /docs said every error is one line of plain text; 405 (guard) and 406 (Servant Accept check) have empty bodies. Wording fixed.
+- CLAUDE.md no longer guesses about the host's daemon; it says the VM tests need a KVM-capable builder.
+- User went away for ~2h and asked for full autonomy: plan is to open a PR for servant-api, not merge, not force-push.

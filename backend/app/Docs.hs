@@ -36,7 +36,7 @@ overview :: DocIntro
 overview = DocIntro "Overview"
   [ "Generated when the daemon starts from the Servant type in `backend/app/Api.hs`."
   , "The daemon listens on 127.0.0.1 only. Requests must use a loopback `Host`, must not carry an `Origin` header, and must use GET or HEAD."
-  , "Errors are one line of plain text with `Cache-Control: no-store`:"
+  , "Errors are one line of plain text with `Cache-Control: no-store`, except 405 and 406, which have an empty body:"
   , unlines
       [ "- 400: malformed recipe, snapshot ID or Git ref, or a non-loopback `Host`"
       , "- 403: cross-origin browser request"

@@ -118,7 +118,7 @@ Add the input to your system flake with `inputs.treeweave.url = "github:jhhuh/tr
 }
 ```
 
-The NixOS service runs as the system user `treeweave`. Git refuses to fetch from a local repository that belongs to another user, so a local path in `repos` must belong to `treeweave`.
+The NixOS service runs as the system user `treeweave`. A local path in `repos` must be readable by that user, for example through file ownership, group membership or world-readable permissions.
 
 For home-manager, import `inputs.treeweave.homeModules.default` and set the same `services.treeweave` options. It runs a systemd user service with the default cache in `~/.cache/treeweave`, so local repositories in your home directory work as aliases. It supports Linux only.
 
