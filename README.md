@@ -112,3 +112,7 @@ python3 test/integration.py --with-nix --executable "$PWD/result/bin/treeweave"
 The integration test compares a composed tree with Git’s own cherry-pick result and exercises fork selection, conflicts, concurrent requests, and cached snapshots after restart. The extended Nix test creates a lock, updates it, then fetches the old lock in a fresh store after the upstream repository disappears.
 
 The URL grammar lives in `backend/app/Recipe.hs`, Git resolution and snapshot publication in `backend/app/Engine.hs`, and the HTTP routes and CLI in `backend/app/Main.hs`.
+
+## Credits
+
+Ji-Haeng Huh proposed Treeweave and used Codex in ChatGPT to write its initial implementation.
