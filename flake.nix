@@ -1,0 +1,57 @@
+{
+  description = "Compose Git revisions and serve the resulting source archives over HTTP";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+
+  outputs = { self, nixpkgs }:
+    let
+      systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
+      each = nixpkgs.lib.genAttrs systems;
+    in {
+      packages = each (system:
+        let
+          pkgs = nixpkgs.legacyPackages.${system};
+          hs = pkgs.haskellPackages;
+          backend = hs.mkDerivation {
+            pname = "treeweave";
+            version = "0.1.0.0";
+            src = ./backend;
+            isLibrary = false;
+            isExecutable = true;
+            executableHaskellDepends = with hs; [
+              base aeson bytestring containers cryptohash-sha256 directory filelock filepath
+              http-types optparse-applicative process temporary text unix wai warp
+            ];
+            license = [ ];
+          };
+        in {
+          default = pkgs.runCommand "treeweave" {
+            nativeBuildInputs = [ pkgs.makeWrapper ];
+            meta.mainProgram = "treeweave";
+          } ''
+            mkdir -p $out/bin
+            makeWrapper ${backend}/bin/treeweave $out/bin/treeweave \
+              --prefix PATH : ${pkgs.lib.makeBinPath [ pkgs.gitMinimal pkgs.curl pkgs.gzip ]}
+            ln -s treeweave $out/bin/flake-compose
+          '';
+        });
+      apps = each (system: {
+        default = {
+          type = "app";
+          program = "${self.packages.${system}.default}/bin/treeweave";
+          meta.description = "Start the loopback Git composition daemon";
+        };
+      });
+      checks = each (system:
+        let pkgs = nixpkgs.legacyPackages.${system};
+        in {
+          integration = pkgs.runCommand "treeweave-integration" {
+            nativeBuildInputs = [ self.packages.${system}.default pkgs.python3 pkgs.git ];
+          } ''
+            export HOME="$TMPDIR/home"
+            mkdir -p "$HOME"
+            python3 ${./test/integration.py}
+            touch "$out"
+          '';
+        });
+    };
+}

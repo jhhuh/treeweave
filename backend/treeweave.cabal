@@ -1,0 +1,15 @@
+cabal-version: 2.4
+name: treeweave
+version: 0.1.0.0
+build-type: Simple
+synopsis: Serve Git source archives assembled from branches, commits and pull requests
+
+executable treeweave
+  main-is: Main.hs
+  hs-source-dirs: app
+  other-modules: Recipe, Engine
+  default-language: Haskell2010
+  ghc-options: -Wall -O1 -threaded -rtsopts
+  build-depends: base >=4.14 && <5, aeson >=2, bytestring, containers,
+    cryptohash-sha256, directory, filelock, filepath, http-types, optparse-applicative,
+    process, temporary, text, unix, wai, warp
