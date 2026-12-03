@@ -16,3 +16,12 @@
 - Rejected: OpenAPI/Swagger UI (path params cannot contain `/`, so recipe routes would be misdescribed and "try it" would send `%2F`); CaptureAll + handler parse (type says nothing beyond `/v1/**`).
 - Verified in sources: servant 0.20.3 / servant-server 0.20.3 / servant-docs 0.13.1 / commonmark 0.2.6.1 available, not broken. servant-docs' Stream instance omits response headers. Servant's streamRouter does not empty HEAD bodies itself (expect Warp to); SourceT.readFile uses 4 KiB chunks + flush per chunk.
 - Spec: `artifacts/spec_2026-12-04_servant-api.md`.
+
+## 2026-12-04T07:15+09:00 — Servant API type + /docs implemented (branch servant-api)
+
+- Task 1: characterisation assertions (headers, Link, Content-Length, error bodies, guards) passed against the old router first.
+- Task 2 gotchas: a type alias containing `:>` used on the left of `:>` nests as `(a :> b) :> c`, which has no HasServer instance — parameterise the alias (`type Snapshot api = ... :> api`). `run` clashes with Warp's export; renamed `engineIO`. `safeLink (Proxy @Api)` resolved through the custom combinator branch without a fallback.
+- Task 3 gotchas: `respHeaders` lens is only in `Servant.Docs.Internal`. The orphan `HasDocs (Stream … (Headers ls a))` instance silently lost to the stock OVERLAPPABLE one until `PolyKinds` was enabled (Stream's method is poly-kinded; without it the instance's `method` defaults to kind Type and never matches `'GET`). servant-docs prints headers via `show`, and commonmark turned `<http://…>` into an autolink — Docs.tidyHeaders rewrites those lines into code spans.
+- Playwright MCP failed (no Chrome at /opt/google/chrome); screenshots taken with `nix shell nixpkgs#chromium -c chromium --headless=new --screenshot` instead.
+- Deviations from plan: health body type is `Ok` (not Text) so it can have a ToSample; ToSample/ToCapture instances live in Api.hs (non-orphan) instead of Docs.hs; grammar text is a DocIntro (shown once) rather than a per-endpoint note.
+- Verified: integration test (cabal binary), `nix flake check` (all checks passed), `--with-nix` cold lock replay passed with streamed responses (so Nix's Accept handling is fine). Logs: artifacts/logs/servant_*.log.

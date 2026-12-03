@@ -1,0 +1,14 @@
+treeweave listening on http://127.0.0.1:56655 (cache /tmp/tmpdwo1z3so/cache)
+unpacking 'http://127.0.0.1:56655/v1/repo/fixture/base/channel/rebase/79bf052cd63ad9a34fa8eab36c02c482090f2372/90dd13cad4a45e9b132b246a2443aa39cdfffb9d/source.tar.gz' into the Git cache...
+warning: creating lock file "/tmp/tmpdwo1z3so/consumer/flake.lock": 
+• Added input 'chosen':
+    'http://127.0.0.1:56655/v1/snapshots/3a1a99cb35cf0ebba73c68583a5b9d6dc8a08191fca3a0435b08b37ef1e01f00/source.tar.gz?narHash=sha256-ZVAMDTz4p9xthWFtFIrCf%2BY8VtBMvtivoMUQ8jMTktA%3D' (2026-12-03)
+unpacking 'http://127.0.0.1:56655/v1/repo/fixture/base/channel/rebase/79bf052cd63ad9a34fa8eab36c02c482090f2372/90dd13cad4a45e9b132b246a2443aa39cdfffb9d/source.tar.gz' into the Git cache...
+warning: updating lock file "/tmp/tmpdwo1z3so/consumer/flake.lock":
+• Updated input 'chosen':
+    'http://127.0.0.1:56655/v1/snapshots/3a1a99cb35cf0ebba73c68583a5b9d6dc8a08191fca3a0435b08b37ef1e01f00/source.tar.gz?narHash=sha256-ZVAMDTz4p9xthWFtFIrCf%2BY8VtBMvtivoMUQ8jMTktA%3D' (2026-12-03)
+  → 'http://127.0.0.1:56655/v1/snapshots/910c06be71c3646b7a1ba985b6dc644ed000935d15f9f68543a9f36a3a885696/source.tar.gz?narHash=sha256-DVFdE3v%2BB4E%2B7/p1zDiP887LXfg00Krylf0v0sd2LEM%3D' (2026-12-03)
+treeweave listening on http://127.0.0.1:56655 (cache /tmp/tmpdwo1z3so/cache)
+unpacking 'http://127.0.0.1:56655/v1/snapshots/3a1a99cb35cf0ebba73c68583a5b9d6dc8a08191fca3a0435b08b37ef1e01f00/source.tar.gz' into the Git cache...
+Passed composition, Git tree, conflict, concurrency, moving-ref and restart checks. Passed cold Nix lock replay.
+with-nix exit=0

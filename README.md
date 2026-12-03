@@ -55,6 +55,8 @@ curl -fsS "$recipe/recipe.json"
 /v1/snapshots/ID/recipe.json
 ```
 
+A running daemon serves this reference, generated from its Servant API type, at `http://127.0.0.1:7419/docs`.
+
 A source is `github/OWNER/REPO`, `gitlab/GROUP/REPO`, or an alias registered with `--repo NAME=URL` and referenced as `repo/NAME`. Aliases also work for Codeberg, self-hosted forges and nested GitLab groups. A revision is a branch, a tag prefixed with `tag:`, or a full 40-character lowercase SHA-1. Write `release~testing` for the branch `release/testing`. A short hex string resolves as a branch name.
 
 | Operation | Change applied to the accumulated tree |
