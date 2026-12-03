@@ -22,6 +22,7 @@ nix develop -c overmind start -D      # Procfile: daemon on :7419 (API page at /
 - Flakes only see git-tracked files: `git add` new files before `nix build` / `nix develop`.
 - There is one test: `integration.py` runs a single sequential `check()` against local fixture repos. There is no per-test selector and no linter (`-Wall` in the cabal file is the only static check).
 - `nix flake check` runs the test without `--with-nix`; run that variant by hand.
+- On Linux, `nix flake check` also runs NixOS VM tests for `nix/nixos-module.nix` and `nix/home-module.nix` (`nix build .#checks.x86_64-linux.nixos-module -L` to run one). Builds go to the host's Nix daemon, which has KVM. Both modules share their options and the systemd `ExecStart` escaping in `nix/common.nix`.
 
 ## Things that span files
 

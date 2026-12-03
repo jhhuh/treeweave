@@ -25,3 +25,11 @@
 - Playwright MCP failed (no Chrome at /opt/google/chrome); screenshots taken with `nix shell nixpkgs#chromium -c chromium --headless=new --screenshot` instead.
 - Deviations from plan: health body type is `Ok` (not Text) so it can have a ToSample; ToSample/ToCapture instances live in Api.hs (non-orphan) instead of Docs.hs; grammar text is a DocIntro (shown once) rather than a per-endpoint note.
 - Verified: integration test (cabal binary), `nix flake check` (all checks passed), `--with-nix` cold lock replay passed with streamed responses (so Nix's Accept handling is fine). Logs: artifacts/logs/servant_*.log.
+
+## 2026-12-04T07:18+09:00 — NixOS + home-manager modules with VM tests
+
+- User asked (mid-execution) for a NixOS service module, a home-manager module, and integration tests for both as NixOS VM tests. Added as plan Part 2 (Tasks 5–7).
+- Decisions: shared options in nix/common.nix (enable, package, port, repos, environmentFile); NixOS uses a fixed `treeweave` system user (not DynamicUser) because Git refuses to fetch from local repos owned by another user; HM is Linux-only (assertPlatform); outputs `nixosModules.default` and `homeModules.default`; new input home-manager release-26.05 following nixpkgs.
+- Correction: the plan expected the VM tests to run under QEMU TCG because the sandbox has no /dev/kvm. In fact the sandbox's nix uses the host daemon, which has KVM: the NixOS test script ran in 18 s and the HM test in 14 s.
+- Mistake: commit a289bb4 ("Add project skills…") also picked up the staged NixOS module, common.nix, its test and the flake.nix wiring. It was already pushed to servant-api, so I left it rather than force-push without approval. Logged in 81b62fe's message.
+- Verified: both VM tests pass (logs/nixos_module_test.log, logs/home_manager_module_test.log); each fetches /health, a composed tarball from a local alias repo, and /docs.
