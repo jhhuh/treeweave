@@ -47,6 +47,7 @@
             ];
           };
         });
+      nixosModules.default = import ./nix/nixos-module.nix self;
       apps = each (system: {
         default = {
           type = "app";
@@ -65,6 +66,8 @@
             python3 ${./test/integration.py}
             touch "$out"
           '';
+        } // nixpkgs.lib.optionalAttrs pkgs.stdenv.isLinux {
+          nixos-module = import ./nix/tests/nixos.nix { inherit pkgs self; };
         });
     };
 }
