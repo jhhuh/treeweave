@@ -40,3 +40,9 @@
 - /docs said every error is one line of plain text; 405 (guard) and 406 (Servant Accept check) have empty bodies. Wording fixed.
 - CLAUDE.md no longer guesses about the host's daemon; it says the VM tests need a KVM-capable builder.
 - User went away for ~2h and asked for full autonomy: plan is to open a PR for servant-api, not merge, not force-push.
+
+## 2026-12-04T07:24+09:00 — PR opened
+
+- Opened https://github.com/jhhuh/treeweave/pull/1 (servant-api → main); not merged, awaiting the user's review.
+- Skipped gates, recorded here for honesty: the brainstorming skill's written-spec review and the writing-plans execution-mode choice were both skipped because the user said "go ahead"; ran inline.
+- Still open from earlier: the old attribution commits remain reachable on GitHub by SHA. The user has not answered the offer to delete and recreate the repo.
