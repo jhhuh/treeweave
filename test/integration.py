@@ -142,6 +142,9 @@ def wire_checks(base, port, url, pinned):
     assert fetch(url, headers={"Sec-Fetch-Site": "cross-site"})[0] == 403
     code, headers, body = fetch(url, "POST")
     assert (code, headers["Allow"], body) == (405, "GET, HEAD", b""), (code, dict(headers), body)
+    for u in [base + "/foo", base + "/v1/repo/fixture/base/channel"]:
+        code, headers, body = fetch(u)
+        assert code == 404 and headers["Content-Type"] == "text/plain; charset=utf-8", (u, code, body)
 
 
 def nix(args, store, cache, **opts):

@@ -1,6 +1,6 @@
 module Recipe
-  ( Source(..), Op(..), Recipe(..), File(..), Route(..)
-  , parseRoute, validName, isOid, sourceName, fileName
+  ( Source(..), Op(..), Recipe(..), File(..)
+  , parseRecipe, snapshotKey, validName, isOid, sourceName, fileName
   ) where
 
 import Data.Char (isAsciiLower, isAsciiUpper, isDigit)
@@ -12,7 +12,6 @@ data Op = Pick String | Delta String String | Rebase String String | PrDelta Str
   deriving (Eq, Ord, Show)
 data Recipe = Recipe Source String [(Maybe Source, Op)] deriving (Eq, Ord, Show)
 data File = Archive | Manifest deriving (Eq, Ord, Show)
-data Route = Compose Recipe File | Snapshot String File deriving (Eq, Ord, Show)
 
 sourceName :: Source -> String
 sourceName (GitHub owner repo) = intercalate "/" ["github", owner, repo]
@@ -79,19 +78,15 @@ operations xs = do
       Right (PrDelta n, ys)
     one _ = Left "expected pick/REV, delta/OLD/TIP, rebase/OLD/TIP or pr-delta/NUMBER"
 
-parseRoute :: [String] -> Either String Route
-parseRoute path = case reverse path of
-  ("source.tar.gz":rest) -> body (reverse rest) Archive
-  ("recipe.json":rest) -> body (reverse rest) Manifest
-  _ -> Left "end the URL with source.tar.gz or recipe.json"
-  where
-    body ["v1","snapshots",key] f
-      | length key == 64 && all hex key = Right (Snapshot key f)
-    body ("v1":xs) f = do
-      (s, rest) <- sourcePrefix xs
-      recipe s rest f
-    body _ _ = Left "expected /v1/"
-    recipe source ("base":s:xs) f = do
-      r <- Recipe source <$> ref s <*> operations xs
-      pure (Compose r f)
-    recipe _ _ _ = Left "expected base/REV after the repository"
+-- | The segments after /v1/ for a composed tree, without the file name.
+parseRecipe :: [String] -> Either String Recipe
+parseRecipe xs = do
+  (source, rest) <- sourcePrefix xs
+  case rest of
+    "base":s:ops -> Recipe source <$> ref s <*> operations ops
+    _ -> Left "expected base/REV after the repository"
+
+snapshotKey :: String -> Either String String
+snapshotKey key
+  | length key == 64 && all hex key = Right key
+  | otherwise = Left "expected a 64-character lowercase hex snapshot ID"

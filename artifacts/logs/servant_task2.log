@@ -1,0 +1,5 @@
+warning: Git tree '/home/jhhuh/Sync/proj/treeweave' is dirty
+[5 of 5] Linking dist-newstyle/build/x86_64-linux/ghc-9.10.3/treeweave-0.1.0.0/x/treeweave/build/treeweave/treeweave [Objects changed]
+treeweave listening on http://127.0.0.1:36751 (cache /tmp/nix-shell.vNwy9x/tmplkl3ark4/cache)
+treeweave listening on http://127.0.0.1:36751 (cache /tmp/nix-shell.vNwy9x/tmplkl3ark4/cache)
+Passed composition, Git tree, conflict, concurrency, moving-ref and restart checks.
