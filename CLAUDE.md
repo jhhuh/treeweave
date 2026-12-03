@@ -7,6 +7,8 @@ Treeweave is a loopback HTTP daemon (Haskell, Warp) that composes a Git tree fro
 ## Commands
 
 ```sh
+nix develop -c bash -c 'cd backend && cabal build'   # dev build; binary via `cabal list-bin treeweave`
+nix develop -c bash -c 'python3 test/integration.py --executable "$(cd backend && cabal list-bin treeweave)"'
 nix build                      # wrapped binary at result/bin/treeweave (git, curl, gzip on PATH)
 nix flake check                # builds, then runs test/integration.py in the sandbox
 nix run . -- --repo NAME=/abs/path --port 7419 --cache DIR
@@ -15,13 +17,14 @@ python3 test/integration.py --with-nix --executable "$PWD/result/bin/treeweave" 
 (cd backend && cabal run treeweave)   # needs GHC, cabal, git, curl, gzip on PATH
 ```
 
-- The flake defines no `devShells`, so `nix develop` does not give a GHC/cabal environment.
+- The devShell takes GHC and its packages from the backend derivation's `.env` (`backendFor` in `flake.nix`), so cabal builds offline; ignore the "package list does not exist" warning. It also provides git, curl, gzip, python3, overmind and tmux.
+- Flakes only see git-tracked files: `git add` new files before `nix build` / `nix develop`.
 - There is one test: `integration.py` runs a single sequential `check()` against local fixture repos. There is no per-test selector and no linter (`-Wall` in the cabal file is the only static check).
 - `nix flake check` runs the test without `--with-nix`; run that variant by hand.
 
 ## Things that span files
 
-- **Dependencies are listed twice.** `flake.nix` uses `haskellPackages.mkDerivation` with a hand-written `executableHaskellDepends`, not `callCabal2nix`. A new package goes in both `backend/treeweave.cabal` and `flake.nix`; a new module goes in `other-modules`.
+- **Dependencies are listed twice.** `flake.nix` uses `haskellPackages.mkDerivation` (in `backendFor`, shared by the package and the devShell) with a hand-written `executableHaskellDepends`, not `callCabal2nix`. A new package goes in both `backend/treeweave.cabal` and `flake.nix`; a new module goes in `other-modules`.
 - **Snapshot IDs are a compatibility surface.** The ID is SHA-256 of the encoded `plan` JSON in `Engine.compose` (`schema`, `git --version` string, source, base, steps). Changing the plan's fields or their encoding changes every ID, which breaks pinned `/v1/snapshots/ID/` URLs and consumers' `flake.lock` files. The same holds for archive bytes (`git archive` flags, `--prefix=source/`, mtime from the base commit): Nix records a `narHash`.
 - **flake-compose compatibility is intentional.** The old-cache fallback in `Main.defaultCache`, the `flake-compose` symlink in `flake.nix`, the `FLAKE_COMPOSE_GITHUB_TOKEN` fallback and the `refs/compose/` ref namespace all exist for upgrades from the previous name. Don't rename them away.
 - **Test coverage is alias-only.** The integration test uses local repos via `--repo`. The GitHub/GitLab branches of `Engine.prBounds` and `Engine.api` (forge REST calls through `curl`) are not exercised by any test.

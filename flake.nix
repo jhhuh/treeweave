@@ -6,23 +6,25 @@
     let
       systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
       each = nixpkgs.lib.genAttrs systems;
+      backendFor = pkgs:
+        let hs = pkgs.haskellPackages;
+        in hs.mkDerivation {
+          pname = "treeweave";
+          version = "0.1.0.0";
+          src = ./backend;
+          isLibrary = false;
+          isExecutable = true;
+          executableHaskellDepends = with hs; [
+            base aeson bytestring containers cryptohash-sha256 directory filelock filepath
+            http-types optparse-applicative process temporary text unix wai warp
+          ];
+          license = [ ];
+        };
     in {
       packages = each (system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
-          hs = pkgs.haskellPackages;
-          backend = hs.mkDerivation {
-            pname = "treeweave";
-            version = "0.1.0.0";
-            src = ./backend;
-            isLibrary = false;
-            isExecutable = true;
-            executableHaskellDepends = with hs; [
-              base aeson bytestring containers cryptohash-sha256 directory filelock filepath
-              http-types optparse-applicative process temporary text unix wai warp
-            ];
-            license = [ ];
-          };
+          backend = backendFor pkgs;
         in {
           default = pkgs.runCommand "treeweave" {
             nativeBuildInputs = [ pkgs.makeWrapper ];
@@ -33,6 +35,16 @@
               --prefix PATH : ${pkgs.lib.makeBinPath [ pkgs.gitMinimal pkgs.curl pkgs.gzip ]}
             ln -s treeweave $out/bin/flake-compose
           '';
+        });
+      devShells = each (system:
+        let pkgs = nixpkgs.legacyPackages.${system};
+        in {
+          default = pkgs.mkShell {
+            inputsFrom = [ (backendFor pkgs).env ];
+            packages = with pkgs; [
+              cabal-install gitMinimal curl gzip python3 overmind tmux
+            ];
+          };
         });
       apps = each (system: {
         default = {
