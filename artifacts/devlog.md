@@ -46,3 +46,9 @@
 - Opened https://github.com/jhhuh/treeweave/pull/1 (servant-api → main); not merged, awaiting the user's review.
 - Skipped gates, recorded here for honesty: the brainstorming skill's written-spec review and the writing-plans execution-mode choice were both skipped because the user said "go ahead"; ran inline.
 - Still open from earlier: the old attribution commits remain reachable on GitHub by SHA. The user has not answered the offer to delete and recreate the repo.
+
+## 2026-12-04T12:12+09:00 — squash-merging PR #1 at the user's request
+
+- User asked to squash-merge PR #1 into main. Squashing also folds away the mixed commit a289bb4.
+- Pre-merge check on branch tip 8a93ded: `nix flake check -L` → "all checks passed!" (package, devShell, integration, nixos-module, home-manager-module); every check derivation was already in the store from an earlier passing build. Log: logs/premerge_flake_check.log. main is the branch's merge base, so the squashed tree equals the tip.
+- The servant-api branch is kept on GitHub (deletion not requested).
