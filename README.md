@@ -55,6 +55,8 @@ curl -fsS "$recipe/recipe.json"
 /v1/snapshots/ID/recipe.json
 ```
 
+A running daemon serves this reference, generated from its Servant API type, at `http://127.0.0.1:7419/docs`.
+
 A source is `github/OWNER/REPO`, `gitlab/GROUP/REPO`, or an alias registered with `--repo NAME=URL` and referenced as `repo/NAME`. Aliases also work for Codeberg, self-hosted forges and nested GitLab groups. A revision is a branch, a tag prefixed with `tag:`, or a full 40-character lowercase SHA-1. Write `release~testing` for the branch `release/testing`. A short hex string resolves as a branch name.
 
 | Operation | Change applied to the accumulated tree |
@@ -97,6 +99,29 @@ Use the recipe URL in your consuming project’s `flake.nix`. This example appli
 
 Run `nix flake lock` to record the immutable snapshot URL and Nix’s `narHash`. To follow a channel, replace the base commit with `nixos-unstable`. Run `nix flake update nixpkgs --refresh` when you want to resolve that recipe again. The daemon must be reachable when Nix needs to fetch the source. A loopback URL refers to the machine performing that fetch.
 
+## Run as a service
+
+The flake provides a NixOS module and a home-manager module. Both accept the same options: `enable`, `package`, `port`, `repos` and `environmentFile`. To authenticate GitHub API requests without putting the token in the Nix store, point `environmentFile` at a file that contains `TREEWEAVE_GITHUB_TOKEN=...`.
+
+Add the input to your system flake with `inputs.treeweave.url = "github:jhhuh/treeweave";`, pass `inputs` to your modules, then enable the service:
+
+```nix
+{ inputs, ... }:
+{
+  # A system service with its cache in /var/cache/treeweave
+  imports = [ inputs.treeweave.nixosModules.default ];
+  services.treeweave = {
+    enable = true;
+    repos.upstream = "https://example.org/project.git";
+    environmentFile = "/run/secrets/treeweave.env";
+  };
+}
+```
+
+The NixOS service runs as the system user `treeweave`. A local path in `repos` must be readable by that user, for example through file ownership, group membership or world-readable permissions.
+
+For home-manager, import `inputs.treeweave.homeModules.default` and set the same `services.treeweave` options. It runs a systemd user service with the default cache in `~/.cache/treeweave`, so local repositories in your home directory work as aliases. It supports Linux only.
+
 ## Upgrading from flake-compose
 
 Existing recipe and snapshot URLs work as written. On first use, Treeweave reuses the old default cache if it contains snapshots and the new default directory does not exist. If you previously set `--cache`, pass the same directory. The Nix package also provides the old command name for scripts. `TREEWEAVE_GITHUB_TOKEN` takes precedence over the previous `FLAKE_COMPOSE_GITHUB_TOKEN` setting.
@@ -109,9 +134,9 @@ nix build
 python3 test/integration.py --with-nix --executable "$PWD/result/bin/treeweave"
 ```
 
-The integration test compares a composed tree with Git’s own cherry-pick result and exercises fork selection, conflicts, concurrent requests, and cached snapshots after restart. The extended Nix test creates a lock, updates it, then fetches the old lock in a fresh store after the upstream repository disappears.
+The integration test compares a composed tree with Git’s own cherry-pick result and exercises fork selection, conflicts, concurrent requests, cached snapshots after restart, and the response headers clients rely on. The extended Nix test creates a lock, updates it, then fetches the old lock in a fresh store after the upstream repository disappears. On Linux, `nix flake check` also boots NixOS VMs that run the NixOS and home-manager modules and fetch an archive from each.
 
-The URL grammar lives in `backend/app/Recipe.hs`, Git resolution and snapshot publication in `backend/app/Engine.hs`, and the HTTP routes and CLI in `backend/app/Main.hs`.
+The URL grammar lives in `backend/app/Recipe.hs`, Git resolution and snapshot publication in `backend/app/Engine.hs`, the HTTP routes as a Servant type in `backend/app/Api.hs`, the generated `/docs` page in `backend/app/Docs.hs`, handlers and the CLI in `backend/app/Main.hs`, and the service modules in `nix/`.
 
 ## Credits
 

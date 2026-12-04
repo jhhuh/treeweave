@@ -1,8 +1,12 @@
 {
   description = "Compose Git revisions and serve the resulting source archives over HTTP";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.home-manager = {
+    url = "github:nix-community/home-manager/release-26.05";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
 
-  outputs = { self, nixpkgs }:
+  outputs = { self, nixpkgs, home-manager }:
     let
       systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
       each = nixpkgs.lib.genAttrs systems;
@@ -17,6 +21,7 @@
           executableHaskellDepends = with hs; [
             base aeson bytestring containers cryptohash-sha256 directory filelock filepath
             http-types optparse-applicative process temporary text unix wai warp
+            http-media servant servant-server commonmark lens servant-docs
           ];
           license = [ ];
         };
@@ -46,6 +51,8 @@
             ];
           };
         });
+      nixosModules.default = import ./nix/nixos-module.nix self;
+      homeModules.default = import ./nix/home-module.nix self;
       apps = each (system: {
         default = {
           type = "app";
@@ -64,6 +71,9 @@
             python3 ${./test/integration.py}
             touch "$out"
           '';
+        } // nixpkgs.lib.optionalAttrs pkgs.stdenv.isLinux {
+          nixos-module = import ./nix/tests/nixos.nix { inherit pkgs self; };
+          home-manager-module = import ./nix/tests/home-manager.nix { inherit pkgs self home-manager; };
         });
     };
 }

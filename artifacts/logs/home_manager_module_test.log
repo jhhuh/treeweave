@@ -1,0 +1,1132 @@
+warning: Git tree '/home/jhhuh/Sync/proj/treeweave' is dirty
+these 40 derivations will be built:
+  /nix/store/49rmy7amavpcxv16skzbndnls28g6cxi-dummy-xdg-mime-dirs1.drv
+  /nix/store/54ssj6ij06yl0xlpaikn4am6khwa6pm9-hm-session-vars.sh.drv
+  /nix/store/ddr249300h2yws6hfzq14zfaabf0mgqv-dummy-xdg-mime-dirs2.drv
+  /nix/store/vv2w9npw6xw3zyajialggqr6x0x4d3cy-options.json.drv
+  /nix/store/dlpyn6wcf13795f17jwwcpj3sy48mgns-home-configuration-reference-manpage.drv
+  /nix/store/fbcc1q0y8b0m045n1a79qgbv7nwssv32-home-manager-path.drv
+  /nix/store/4discl2d234f21xllgm2x12iyccm60px-hm-modules-messages.drv
+  /nix/store/4mc63sm2kgraxvn94gfpygkbwzbrla7p-check-link-targets.sh.drv
+  /nix/store/72pdjdn8c4y62pyyi4a2lnh5aqcq2mmf-cleanup.drv
+  /nix/store/rl1c0anapdil1irpz662hbfjk7gd7rn6-link.drv
+  /nix/store/fw6958zq2c25vrisrs2z8ms4wys6l7gp-activation-script.drv
+  /nix/store/327lll78jzv25p05l8jyx7v96chkczdd-hm_environment.d10homemanager.conf.drv
+  /nix/store/403dixvm0mgf9z0bmj23hql24jjrpls5-tray.target.drv
+  /nix/store/4hfjkyabjzilqlhhcsjd7jjm5iqqpy7d-treeweave.service.drv
+  /nix/store/6pc1riwdqxxh7psdfwpm02s6fr5mkwl6-hm_homealice.cache.keep.drv
+  /nix/store/ff6bazlyndyjiwdjvvjhxyxc8m9y0vvj-hm_homealice.localstate.keep.drv
+  /nix/store/w6ywpi66ay79r2pcm8fq0wyzcxi6k338-home-manager-files.drv
+  /nix/store/7qn6px34b968a978yl3hpw307d4niql4-home-manager-generation.drv
+  /nix/store/jxsrjs557njwb47nipp6wabcr90skb7a-hm-setup-env.drv
+  /nix/store/11hgv4qcdg4yhrahasbnx7bk4dds18za-unit-home-manager-alice.service.drv
+  /nix/store/wvh8f09kkl2x4ay79j5c5sg4s7qsl06f-unit-script-linger-users-start.drv
+  /nix/store/cwxmn3z2ln7mxmgqzhg7l5a1g8xj447m-unit-linger-users.service.drv
+  /nix/store/f437s6gr02j9jdz640saz7zs4lnb23xz-system-path.drv
+  /nix/store/g9hp6ywlq26y7kb2k253inmj1s08s7qj-dbus-1.drv
+  /nix/store/6k0yzk8vff9syk553hk682683zkjx13r-X-Restart-Triggers-dbus-broker.drv
+  /nix/store/m5x7xkbxs7bbhi5p8ykrgnm34nsjqmx7-unit-dbus-broker.service.drv
+  /nix/store/04ijw2818pdx3djb3ab9jg5qzjzz338j-system-units.drv
+  /nix/store/xz1rwil38g2rrfwyz5lin1fngpfk8vmn-unit-dbus-broker.service.drv
+  /nix/store/nx1mckqxzdnh0vrv7g7bpx0z0br7c7aj-user-units.drv
+  /nix/store/1h2vcss7nkdkzk01fi5mjxs8q9wifisl-etc.drv
+  /nix/store/67jrkj0xmlxiz42p6gnf9zr9x4sjswd5-users-groups.json.drv
+  /nix/store/rqy6d2fy0w5c81rk666z1irs7nsy3ixa-test-script.drv
+  /nix/store/yx0j29fhpwhk0lk6vcvhhgyywcm241mn-activate.drv
+  /nix/store/wr0b1wmwb109nmkrf7hb80k5hdqs5n8s-nixos-system-machine-test.drv
+  /nix/store/lvmkd2r503q44bydfgjxczf6jyars2y5-closure-info.drv
+  /nix/store/wfr6cfnzp4phy9fshhdrrrvv5z748ql3-run-nixos-vm.drv
+  /nix/store/8h8y7wg876n7k63xafv24c5gqpnbvbb8-nixos-vm.drv
+  /nix/store/w82maym205vs9c8pynq316f7dz9r5wc4-driverConfiguration.json.drv
+  /nix/store/6n4ai5bgh9p5sl2nk19ihsx2f7q5yxav-nixos-test-driver-treeweave-home-manager-module.drv
+  /nix/store/nfg6mg6b4avn5jplka73klfdisvb99y9-vm-test-run-treeweave-home-manager-module.drv
+these 7 paths will be fetched (1.3 MiB download, 4.1 MiB unpacked):
+  /nix/store/rzdinfs80vmbs1qr74xdsdk6y4v00inz-dry-activate
+  /nix/store/iqn9whdhc713sinrcys8vb0cpv0ky8a3-nixos-render-docs-0.0
+  /nix/store/dlpwc58kqjc10yg0lpv3mh9nv2bdb694-python3.13-markdown-it-py-4.0.0
+  /nix/store/c0rv715h5h83snzhgb7rysmwgc1h4sw0-python3.13-mdit-py-plugins-0.5.0
+  /nix/store/hz1pmn049vs05n1kjrybkir3kn7jk9dc-python3.13-mdurl-0.1.2
+  /nix/store/zxznj67q4m8fmygl3k3b5ksk3dh1sr25-sd-switch-0.6.3
+  /nix/store/35pqq4asb3pzcf7rrxscg7xvddiv8ayv-users-groups.json
+building '/nix/store/rqy6d2fy0w5c81rk666z1irs7nsy3ixa-test-script.drv'...
+building '/nix/store/f437s6gr02j9jdz640saz7zs4lnb23xz-system-path.drv'...
+copying path '/nix/store/35pqq4asb3pzcf7rrxscg7xvddiv8ayv-users-groups.json' from 'https://cache.nixos.org'...
+building '/nix/store/jxsrjs557njwb47nipp6wabcr90skb7a-hm-setup-env.drv'...
+building '/nix/store/wvh8f09kkl2x4ay79j5c5sg4s7qsl06f-unit-script-linger-users-start.drv'...
+copying path '/nix/store/zxznj67q4m8fmygl3k3b5ksk3dh1sr25-sd-switch-0.6.3' from 'https://cache.nixos.org'...
+building '/nix/store/49rmy7amavpcxv16skzbndnls28g6cxi-dummy-xdg-mime-dirs1.drv'...
+building '/nix/store/ddr249300h2yws6hfzq14zfaabf0mgqv-dummy-xdg-mime-dirs2.drv'...
+building '/nix/store/54ssj6ij06yl0xlpaikn4am6khwa6pm9-hm-session-vars.sh.drv'...
+building '/nix/store/327lll78jzv25p05l8jyx7v96chkczdd-hm_environment.d10homemanager.conf.drv'...
+building '/nix/store/6pc1riwdqxxh7psdfwpm02s6fr5mkwl6-hm_homealice.cache.keep.drv'...
+building '/nix/store/ff6bazlyndyjiwdjvvjhxyxc8m9y0vvj-hm_homealice.localstate.keep.drv'...
+building '/nix/store/403dixvm0mgf9z0bmj23hql24jjrpls5-tray.target.drv'...
+building '/nix/store/4hfjkyabjzilqlhhcsjd7jjm5iqqpy7d-treeweave.service.drv'...
+building '/nix/store/4discl2d234f21xllgm2x12iyccm60px-hm-modules-messages.drv' on 'ssh-ng://<remote-builder>'...
+copying path '/nix/store/hz1pmn049vs05n1kjrybkir3kn7jk9dc-python3.13-mdurl-0.1.2' from 'https://cache.nixos.org'...
+building '/nix/store/vv2w9npw6xw3zyajialggqr6x0x4d3cy-options.json.drv' on 'ssh-ng://<remote-builder>'...
+system-path> structuredAttrs is enabled
+system-path> created 7044 symlinks in user environment
+system-path> install-info: warning: no info dir entry in `/nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/info/gawknotes.info'
+copying 1 paths...
+copying path '/nix/store/8hh16bm954a2myzcdfh26b1rgdxq3x0d-po' to 'ssh-ng://'...
+copying path '/nix/store/rzdinfs80vmbs1qr74xdsdk6y4v00inz-dry-activate' from 'https://cache.nixos.org'...
+building '/nix/store/w6ywpi66ay79r2pcm8fq0wyzcxi6k338-home-manager-files.drv'...
+building '/nix/store/cwxmn3z2ln7mxmgqzhg7l5a1g8xj447m-unit-linger-users.service.drv'...
+building '/nix/store/g9hp6ywlq26y7kb2k253inmj1s08s7qj-dbus-1.drv'...
+copying path '/nix/store/dlpwc58kqjc10yg0lpv3mh9nv2bdb694-python3.13-markdown-it-py-4.0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/c0rv715h5h83snzhgb7rysmwgc1h4sw0-python3.13-mdit-py-plugins-0.5.0' from 'https://cache.nixos.org'...
+building '/nix/store/6k0yzk8vff9syk553hk682683zkjx13r-X-Restart-Triggers-dbus-broker.drv'...
+copying path '/nix/store/iqn9whdhc713sinrcys8vb0cpv0ky8a3-nixos-render-docs-0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/cnqkic9f40p248qar8nb4889k2zvprbb-brotli-1.2.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/4sz5rnskl3cpxkq68rgc3zhlknn9mbzy-brotli-1.2.1-dev' from 'https://cache.nixos.org'...
+copying 0 paths...
+building '/nix/store/m5x7xkbxs7bbhi5p8ykrgnm34nsjqmx7-unit-dbus-broker.service.drv'...
+building '/nix/store/xz1rwil38g2rrfwyz5lin1fngpfk8vmn-unit-dbus-broker.service.drv'...
+building '/nix/store/nx1mckqxzdnh0vrv7g7bpx0z0br7c7aj-user-units.drv'...
+building '/nix/store/4discl2d234f21xllgm2x12iyccm60px-hm-modules-messages.drv'...
+building '/nix/store/vv2w9npw6xw3zyajialggqr6x0x4d3cy-options.json.drv'...
+copying 1 paths...
+copying path '/nix/store/37ypbnyp092k19vr5vzvlxsrnhn8b2kr-hm-modules-messages' from 'ssh-ng://'...
+building '/nix/store/4mc63sm2kgraxvn94gfpygkbwzbrla7p-check-link-targets.sh.drv'...
+building '/nix/store/72pdjdn8c4y62pyyi4a2lnh5aqcq2mmf-cleanup.drv'...
+building '/nix/store/rl1c0anapdil1irpz662hbfjk7gd7rn6-link.drv'...
+check-link-targets.sh> Running phase: patchPhase
+check-link-targets.sh> Running phase: updateAutotoolsGnuConfigScriptsPhase
+check-link-targets.sh> Running phase: configurePhase
+check-link-targets.sh> no configure script, doing nothing
+check-link-targets.sh> Running phase: buildPhase
+check-link-targets.sh> Running phase: checkPhase
+check-link-targets.sh> Running phase: installPhase
+check-link-targets.sh> no Makefile or custom installPhase, doing nothing
+check-link-targets.sh> Running phase: fixupPhase
+check-link-targets.sh> shrinking RPATHs of ELF executables and libraries in /nix/store/l6jq4bgw5ajvshw2hms2gfk1villh8a0-check-link-targets.sh
+check-link-targets.sh> checking for references to /build/ in /nix/store/l6jq4bgw5ajvshw2hms2gfk1villh8a0-check-link-targets.sh...
+check-link-targets.sh> patching script interpreter paths in /nix/store/l6jq4bgw5ajvshw2hms2gfk1villh8a0-check-link-targets.sh
+copying 1 paths...
+copying path '/nix/store/1a4mg1qxgqwzxnps20lpnva4kpnwfbwc-options.json' from 'ssh-ng://'...
+building '/nix/store/dlpyn6wcf13795f17jwwcpj3sy48mgns-home-configuration-reference-manpage.drv' on 'ssh-ng://<remote-builder>'...
+copying path '/nix/store/9vh8wgpww2bswngy15awr1jiad3b8v7k-install-shell-files' from 'https://cache.nixos.org'...
+copying path '/nix/store/hz1pmn049vs05n1kjrybkir3kn7jk9dc-python3.13-mdurl-0.1.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/dlpwc58kqjc10yg0lpv3mh9nv2bdb694-python3.13-markdown-it-py-4.0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/c0rv715h5h83snzhgb7rysmwgc1h4sw0-python3.13-mdit-py-plugins-0.5.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/iqn9whdhc713sinrcys8vb0cpv0ky8a3-nixos-render-docs-0.0' from 'https://cache.nixos.org'...
+copying 1 paths...
+copying path '/nix/store/pzw7xsi6kh2n16y28brjsi96jnpvfkq5-home-manager.1' to 'ssh-ng://'...
+building '/nix/store/dlpyn6wcf13795f17jwwcpj3sy48mgns-home-configuration-reference-manpage.drv'...
+copying 1 paths...
+copying path '/nix/store/00q6fdaicrr2mw6fvng1kx9jmdkhhcnd-home-configuration-reference-manpage' from 'ssh-ng://'...
+building '/nix/store/fbcc1q0y8b0m045n1a79qgbv7nwssv32-home-manager-path.drv'...
+home-manager-path> structuredAttrs is enabled
+home-manager-path> created 142 symlinks in user environment
+building '/nix/store/fw6958zq2c25vrisrs2z8ms4wys6l7gp-activation-script.drv'...
+building '/nix/store/7qn6px34b968a978yl3hpw307d4niql4-home-manager-generation.drv'...
+building '/nix/store/11hgv4qcdg4yhrahasbnx7bk4dds18za-unit-home-manager-alice.service.drv'...
+building '/nix/store/04ijw2818pdx3djb3ab9jg5qzjzz338j-system-units.drv'...
+building '/nix/store/1h2vcss7nkdkzk01fi5mjxs8q9wifisl-etc.drv'...
+building '/nix/store/yx0j29fhpwhk0lk6vcvhhgyywcm241mn-activate.drv'...
+building '/nix/store/wr0b1wmwb109nmkrf7hb80k5hdqs5n8s-nixos-system-machine-test.drv'...
+nixos-system-machine-test> structuredAttrs is enabled
+building '/nix/store/lvmkd2r503q44bydfgjxczf6jyars2y5-closure-info.drv'...
+closure-info> structuredAttrs is enabled
+building '/nix/store/wfr6cfnzp4phy9fshhdrrrvv5z748ql3-run-nixos-vm.drv'...
+building '/nix/store/8h8y7wg876n7k63xafv24c5gqpnbvbb8-nixos-vm.drv'...
+building '/nix/store/w82maym205vs9c8pynq316f7dz9r5wc4-driverConfiguration.json.drv'...
+driverConfiguration.json> structuredAttrs is enabled
+building '/nix/store/6n4ai5bgh9p5sl2nk19ihsx2f7q5yxav-nixos-test-driver-treeweave-home-manager-module.drv'...
+nixos-test-driver-treeweave-home-manager-module> Running type check (enable/disable: config.skipTypeCheck)
+nixos-test-driver-treeweave-home-manager-module> See https://nixos.org/manual/nixos/stable/#test-opt-skipTypeCheck
+nixos-test-driver-treeweave-home-manager-module> All checks passed!------------------------------------------------- 1/1 files
+nixos-test-driver-treeweave-home-manager-module> Linting test script (enable/disable: config.skipLint)
+nixos-test-driver-treeweave-home-manager-module> See https://nixos.org/manual/nixos/stable/#test-opt-skipLint
+nixos-test-driver-treeweave-home-manager-module> All checks passed!
+building '/nix/store/nfg6mg6b4avn5jplka73klfdisvb99y9-vm-test-run-treeweave-home-manager-module.drv'...
+vm-test-run-treeweave-home-manager-module> Machine state will be reset. To keep it, pass --keep-machine-state
+vm-test-run-treeweave-home-manager-module> start all VLans
+vm-test-run-treeweave-home-manager-module> (finished: start all VLans, in 0.00 seconds)
+vm-test-run-treeweave-home-manager-module> Test will time out and terminate in 3600 seconds
+vm-test-run-treeweave-home-manager-module> run the VM test script
+vm-test-run-treeweave-home-manager-module> additionally exposed symbols:
+vm-test-run-treeweave-home-manager-module>     machine,
+vm-test-run-treeweave-home-manager-module>     vlan1,
+vm-test-run-treeweave-home-manager-module>     start_all, test_script, machines, machines_qemu, machines_nspawn, vlans, driver, log, os, create_machine, subtest, run_tests, join_all, retry, serial_stdout_off, serial_stdout_on, polling_condition, BaseMachine, QemuMachine, NspawnMachine, t, debug, dump_machine_ssh
+vm-test-run-treeweave-home-manager-module> machine: waiting for unit home-manager-alice.service
+vm-test-run-treeweave-home-manager-module> machine: waiting for the VM to finish booting
+vm-test-run-treeweave-home-manager-module> machine: starting vm
+vm-test-run-treeweave-home-manager-module> machine # Disk image does not exist, creating the virtualisation disk image...
+vm-test-run-treeweave-home-manager-module> machine: QEMU running (pid 14)
+vm-test-run-treeweave-home-manager-module> machine # Formatting '/build/vm-state-machine/tmp.1LmCubdvNF', fmt=raw size=1073741824
+vm-test-run-treeweave-home-manager-module> machine # mke2fs 1.47.4 (6-Mar-2025)
+vm-test-run-treeweave-home-manager-module> machine # Discarding device blocks:      0/262144             done
+vm-test-run-treeweave-home-manager-module> machine # Creating filesystem with 262144 4k blocks and 65536 inodes
+vm-test-run-treeweave-home-manager-module> machine # Filesystem UUID: 650cc588-f14e-41fb-8bd0-f2a026ef134a
+vm-test-run-treeweave-home-manager-module> machine # Superblock backups stored on blocks:
+vm-test-run-treeweave-home-manager-module> machine #    32768, 98304, 163840, 229376
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # Allocating group tables: 0/8   done
+vm-test-run-treeweave-home-manager-module> machine # Writing inode tables: 0/8   done
+vm-test-run-treeweave-home-manager-module> machine # Creating journal (8192 blocks): done
+vm-test-run-treeweave-home-manager-module> machine # Writing superblocks and filesystem accounting information: 0/8   done
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # Virtualisation disk image created.
+vm-test-run-treeweave-home-manager-module> machine # cSeaBIOS (version rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org)
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # iPXE (http://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFD1920+3EF31920 CA00
+vm-test-run-treeweave-home-manager-module> machine # Press Ctrl-B to configure iPXE (PCI 00:03.0)...
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # iPXE (http://ipxe.org) 00:09.0 CB00 PCI2.10 PnP PMM 3EFD1920 3EF31920 CB00
+vm-test-run-treeweave-home-manager-module> machine # Press Ctrl-B to configure iPXE (PCI 00:09.0)...
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # Booting from ROM...
+vm-test-run-treeweave-home-manager-module> machine # Probing EDD (edd=off to disable)... ock[    0.000000] Linux version 6.18.66 (nixbld@localhost) (gcc (GCC) 15.3.0, GNU ld (GNU Binutils) 2.46) #1-NixOS SMP PREEMPT_DYNAMIC Mon Nov 30 11:54:05 UTC 2026
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] Command line: console=ttyS0 console=tty0 panic=1 boot.panic_on_fail clocksource=acpi_pm root=fstab loglevel=7 net.ifnames=0 lsm=landlock,yama,bpf init=/nix/store/71xi21fxv2d4amlcslvlm0ybyqali9r2-nixos-system-machine-test/init regInfo=/nix/store/gq9h1ynw95b06285j3m74gw269lxsbmz-closure-info/registration console=ttyS0,115200n8 console=tty0
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-provided physical RAM map:
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000003ffdafff] usable
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x000000003ffdb000-0x000000003fffffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] NX (Execute Disable) protection: active
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] APIC: Static calls initialized
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] SMBIOS 2.8 present.
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] DMI: Memory slots populated: 1/1
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] Hypervisor detected: KVM
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] last_pfn = 0x3ffdb max_arch_pfn = 0x400000000
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+vm-test-run-treeweave-home-manager-module> machine # [    0.000000] kvm-clock: using sched offset of 459791598 cycles
+vm-test-run-treeweave-home-manager-module> machine # [    0.000002] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.000005] tsc: Detected 3699.998 MHz processor
+vm-test-run-treeweave-home-manager-module> machine # [    0.000801] last_pfn = 0x3ffdb max_arch_pfn = 0x400000000
+vm-test-run-treeweave-home-manager-module> machine # [    0.000836] MTRR map: 4 entries (3 fixed + 1 variable; max 19), built from 8 variable MTRRs
+vm-test-run-treeweave-home-manager-module> machine # [    0.000839] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT
+vm-test-run-treeweave-home-manager-module> machine # [    0.002722] found SMP MP-table at [mem 0x000f5470-0x000f547f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002732] Using GB pages for direct mapping
+vm-test-run-treeweave-home-manager-module> machine # [    0.002841] RAMDISK: [mem 0x3e550000-0x3ffcffff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002847] ACPI: Early table checksum verification disabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.002849] ACPI: RSDP 0x00000000000F5290 000014 (v00 BOCHS )
+vm-test-run-treeweave-home-manager-module> machine # [    0.002852] ACPI: RSDT 0x000000003FFE23D9 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002856] ACPI: FACP 0x000000003FFE228D 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002862] ACPI: DSDT 0x000000003FFE0040 00224D (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002864] ACPI: FACS 0x000000003FFE0000 000040
+vm-test-run-treeweave-home-manager-module> machine # [    0.002865] ACPI: APIC 0x000000003FFE2301 000078 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002867] ACPI: HPET 0x000000003FFE2379 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002869] ACPI: WAET 0x000000003FFE23B1 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+vm-test-run-treeweave-home-manager-module> machine # [    0.002870] ACPI: Reserving FACP table memory at [mem 0x3ffe228d-0x3ffe2300]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002871] ACPI: Reserving DSDT table memory at [mem 0x3ffe0040-0x3ffe228c]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002872] ACPI: Reserving FACS table memory at [mem 0x3ffe0000-0x3ffe003f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002872] ACPI: Reserving APIC table memory at [mem 0x3ffe2301-0x3ffe2378]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002873] ACPI: Reserving HPET table memory at [mem 0x3ffe2379-0x3ffe23b0]
+vm-test-run-treeweave-home-manager-module> machine # [    0.002873] ACPI: Reserving WAET table memory at [mem 0x3ffe23b1-0x3ffe23d8]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003320] No NUMA configuration found
+vm-test-run-treeweave-home-manager-module> machine # [    0.003322] Faking a node at [mem 0x0000000000000000-0x000000003ffdafff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003324] NODE_DATA(0) allocated [mem 0x3ffd5780-0x3ffdacff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003414] Zone ranges:
+vm-test-run-treeweave-home-manager-module> machine # [    0.003414]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003416]   DMA32    [mem 0x0000000001000000-0x000000003ffdafff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003417]   Normal   empty
+vm-test-run-treeweave-home-manager-module> machine # [    0.003418]   Device   empty
+vm-test-run-treeweave-home-manager-module> machine # [    0.003418] Movable zone start for each node
+vm-test-run-treeweave-home-manager-module> machine # [    0.003419] Early memory node ranges
+vm-test-run-treeweave-home-manager-module> machine # [    0.003419]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003420]   node   0: [mem 0x0000000000100000-0x000000003ffdafff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003421] Initmem setup node 0 [mem 0x0000000000001000-0x000000003ffdafff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.003440] On node 0, zone DMA: 1 pages in unavailable ranges
+vm-test-run-treeweave-home-manager-module> machine # [    0.003712] On node 0, zone DMA: 97 pages in unavailable ranges
+vm-test-run-treeweave-home-manager-module> machine # [    0.021434] On node 0, zone DMA32: 37 pages in unavailable ranges
+vm-test-run-treeweave-home-manager-module> machine # [    0.022358] ACPI: PM-Timer IO Port: 0x608
+vm-test-run-treeweave-home-manager-module> machine # [    0.022369] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+vm-test-run-treeweave-home-manager-module> machine # [    0.022393] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+vm-test-run-treeweave-home-manager-module> machine # [    0.022395] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+vm-test-run-treeweave-home-manager-module> machine # [    0.022396] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+vm-test-run-treeweave-home-manager-module> machine # [    0.022397] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+vm-test-run-treeweave-home-manager-module> machine # [    0.022398] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+vm-test-run-treeweave-home-manager-module> machine # [    0.022399] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+vm-test-run-treeweave-home-manager-module> machine # [    0.022401] ACPI: Using ACPI (MADT) for SMP configuration information
+vm-test-run-treeweave-home-manager-module> machine # [    0.022402] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+vm-test-run-treeweave-home-manager-module> machine # [    0.022405] TSC deadline timer available
+vm-test-run-treeweave-home-manager-module> machine # [    0.022409] CPU topo: Max. logical packages:   1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022410] CPU topo: Max. logical dies:       1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022410] CPU topo: Max. dies per package:   1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022414] CPU topo: Max. threads per core:   1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022414] CPU topo: Num. cores per package:     1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022415] CPU topo: Num. threads per package:   1
+vm-test-run-treeweave-home-manager-module> machine # [    0.022415] CPU topo: Allowing 1 present CPUs plus 0 hotplug CPUs
+vm-test-run-treeweave-home-manager-module> machine # [    0.022428] kvm-guest: APIC: eoi() replaced with kvm_guest_apic_eoi_write()
+vm-test-run-treeweave-home-manager-module> machine # [    0.022456] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.022457] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.022458] [mem 0x40000000-0xfeffbfff] available for PCI devices
+vm-test-run-treeweave-home-manager-module> machine # [    0.022459] Booting paravirtualized kernel on KVM
+vm-test-run-treeweave-home-manager-module> machine # [    0.022461] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.026996] setup_percpu: NR_CPUS:384 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1
+vm-test-run-treeweave-home-manager-module> machine # [    0.029308] percpu: Embedded 98 pages/cpu s278528 r8192 d114688 u2097152
+vm-test-run-treeweave-home-manager-module> machine # [    0.029348] kvm-guest: PV spinlocks disabled, single CPU
+vm-test-run-treeweave-home-manager-module> machine # [    0.029349] Kernel command line: console=ttyS0 console=tty0 panic=1 boot.panic_on_fail clocksource=acpi_pm root=fstab loglevel=7 net.ifnames=0 lsm=landlock,yama,bpf init=/nix/store/71xi21fxv2d4amlcslvlm0ybyqali9r2-nixos-system-machine-test/init regInfo=/nix/store/gq9h1ynw95b06285j3m74gw269lxsbmz-closure-info/registration console=ttyS0,115200n8 console=tty0
+vm-test-run-treeweave-home-manager-module> machine # [    0.029435] Unknown kernel command line parameters "regInfo=/nix/store/gq9h1ynw95b06285j3m74gw269lxsbmz-closure-info/registration", will be passed to user space.
+vm-test-run-treeweave-home-manager-module> machine # [    0.029451] random: crng init done
+vm-test-run-treeweave-home-manager-module> machine # [    0.029451] printk: log buffer data + meta data: 262144 + 917504 = 1179648 bytes
+vm-test-run-treeweave-home-manager-module> machine # [    0.030548] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.030561] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.030588] Fallback order for Node 0: 0
+vm-test-run-treeweave-home-manager-module> machine # [    0.030591] Built 1 zonelists, mobility grouping on.  Total pages: 262009
+vm-test-run-treeweave-home-manager-module> machine # [    0.030592] Policy zone: DMA32
+vm-test-run-treeweave-home-manager-module> machine # [    0.032777] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+vm-test-run-treeweave-home-manager-module> machine # [    0.035547] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+vm-test-run-treeweave-home-manager-module> machine # [    0.037827] allocated 2097152 bytes of page_ext
+vm-test-run-treeweave-home-manager-module> machine # [    0.047458] ftrace: allocating 48855 entries in 192 pages
+vm-test-run-treeweave-home-manager-module> machine # [    0.047460] ftrace: allocated 192 pages with 2 groups
+vm-test-run-treeweave-home-manager-module> machine # [    0.048277] Dynamic Preempt: lazy
+vm-test-run-treeweave-home-manager-module> machine # [    0.048383] rcu: Preemptible hierarchical RCU implementation.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048384] rcu:        RCU event tracing is enabled.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048384] rcu:        RCU restricting CPUs from NR_CPUS=384 to nr_cpu_ids=1.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048385]     Trampoline variant of Tasks RCU enabled.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048386]     Rude variant of Tasks RCU enabled.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048386]     Tracing variant of Tasks RCU enabled.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048386] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048387] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+vm-test-run-treeweave-home-manager-module> machine # [    0.048402] RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048403] RCU Tasks Rude: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+vm-test-run-treeweave-home-manager-module> machine # [    0.048404] RCU Tasks Trace: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+vm-test-run-treeweave-home-manager-module> machine # [    0.052974] NR_IRQS: 24832, nr_irqs: 256, preallocated irqs: 16
+vm-test-run-treeweave-home-manager-module> machine # [    0.053228] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+vm-test-run-treeweave-home-manager-module> machine # [    0.053233] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.053314] kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+vm-test-run-treeweave-home-manager-module> machine # [    0.060199] Console: colour VGA+ 80x25
+vm-test-run-treeweave-home-manager-module> machine # [    0.060203] printk: legacy console [tty0] enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.100823] printk: legacy console [ttyS0] enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.284356] ACPI: Core revision 20250807
+vm-test-run-treeweave-home-manager-module> machine # [    0.285884] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.288623] APIC: Switch to symmetric I/O mode setup
+vm-test-run-treeweave-home-manager-module> machine # [    0.290261] x2apic enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.291447] APIC: Switched APIC routing to: physical x2apic
+vm-test-run-treeweave-home-manager-module> machine # [    0.294126] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+vm-test-run-treeweave-home-manager-module> machine # [    0.295856] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x6aaaa638e3b, max_idle_ns: 881590585313 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.298752] Calibrating delay loop (skipped) preset value.. 7399.99 BogoMIPS (lpj=3699998)
+vm-test-run-treeweave-home-manager-module> machine # [    0.299878] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+vm-test-run-treeweave-home-manager-module> machine # [    0.300908] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+vm-test-run-treeweave-home-manager-module> machine # [    0.301751] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+vm-test-run-treeweave-home-manager-module> machine # [    0.302755] mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+vm-test-run-treeweave-home-manager-module> machine # [    0.303750] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+vm-test-run-treeweave-home-manager-module> machine # [    0.304751] Transient Scheduler Attacks: Mitigation: Clear CPU buffers
+vm-test-run-treeweave-home-manager-module> machine # [    0.305751] Spectre V2 : Mitigation: Retpolines
+vm-test-run-treeweave-home-manager-module> machine # [    0.306750] Speculative Return Stack Overflow: Mitigation: Safe RET
+vm-test-run-treeweave-home-manager-module> machine # [    0.308751] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+vm-test-run-treeweave-home-manager-module> machine # [    0.310750] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+vm-test-run-treeweave-home-manager-module> machine # [    0.311750] Spectre V2 : Enabling Restricted Speculation for firmware calls
+vm-test-run-treeweave-home-manager-module> machine # [    0.312752] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+vm-test-run-treeweave-home-manager-module> machine # [    0.314751] active return thunk: srso_alias_return_thunk
+vm-test-run-treeweave-home-manager-module> machine # [    0.315769] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+vm-test-run-treeweave-home-manager-module> machine # [    0.316750] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+vm-test-run-treeweave-home-manager-module> machine # [    0.317750] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+vm-test-run-treeweave-home-manager-module> machine # [    0.318750] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+vm-test-run-treeweave-home-manager-module> machine # [    0.319750] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+vm-test-run-treeweave-home-manager-module> machine # [    0.320750] x86/fpu: xstate_offset[9]:  832, xstate_sizes[9]:    8
+vm-test-run-treeweave-home-manager-module> machine # [    0.321751] x86/fpu: Enabled xstate features 0x207, context size is 840 bytes, using 'compacted' format.
+vm-test-run-treeweave-home-manager-module> machine # [    0.355131] Freeing SMP alternatives memory: 48K
+vm-test-run-treeweave-home-manager-module> machine # [    0.355752] pid_max: default: 32768 minimum: 301
+vm-test-run-treeweave-home-manager-module> machine # [    0.357825] LSM: initializing lsm=capability,landlock,yama,bpf,ima
+vm-test-run-treeweave-home-manager-module> machine # [    0.358862] landlock: Up and running.
+vm-test-run-treeweave-home-manager-module> machine # [    0.359750] Yama: becoming mindful.
+vm-test-run-treeweave-home-manager-module> machine # [    0.360997] LSM support for eBPF active
+vm-test-run-treeweave-home-manager-module> machine # [    0.361804] VFS: Disk quotas dquot_6.6.0
+vm-test-run-treeweave-home-manager-module> machine # [    0.363767] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+vm-test-run-treeweave-home-manager-module> machine # [    0.364785] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.365775] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.368279] smpboot: CPU0: AMD Ryzen 9 5900X 12-Core Processor (family: 0x19, model: 0x21, stepping: 0x0)
+vm-test-run-treeweave-home-manager-module> machine # [    0.369432] Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+vm-test-run-treeweave-home-manager-module> machine # [    0.370755] ... version:                   0
+vm-test-run-treeweave-home-manager-module> machine # [    0.371759] ... bit width:                 48
+vm-test-run-treeweave-home-manager-module> machine # [    0.372753] ... generic counters:          6
+vm-test-run-treeweave-home-manager-module> machine # [    0.373753] ... generic bitmap:            000000000000003f
+vm-test-run-treeweave-home-manager-module> machine # [    0.374753] ... fixed-purpose counters:    0
+vm-test-run-treeweave-home-manager-module> machine # [    0.375753] ... fixed-purpose bitmap:      0000000000000000
+vm-test-run-treeweave-home-manager-module> machine # [    0.376753] ... value mask:                0000ffffffffffff
+vm-test-run-treeweave-home-manager-module> machine # [    0.377753] ... max period:                00007fffffffffff
+vm-test-run-treeweave-home-manager-module> machine # [    0.378753] ... global_ctrl mask:          000000000000003f
+vm-test-run-treeweave-home-manager-module> machine # [    0.379845] signal: max sigframe size: 3376
+vm-test-run-treeweave-home-manager-module> machine # [    0.380857] rcu: Hierarchical SRCU implementation.
+vm-test-run-treeweave-home-manager-module> machine # [    0.381758] rcu:        Max phase no-delay instances is 400.
+vm-test-run-treeweave-home-manager-module> machine # [    0.387222] smp: Bringing up secondary CPUs ...
+vm-test-run-treeweave-home-manager-module> machine # [    0.387768] smp: Brought up 1 node, 1 CPU
+vm-test-run-treeweave-home-manager-module> machine # [    0.388756] smpboot: Total of 1 processors activated (7399.99 BogoMIPS)
+vm-test-run-treeweave-home-manager-module> machine # [    0.389932] Memory: 945016K/1048036K available (17234K kernel code, 2724K rwdata, 13592K rodata, 3656K init, 2960K bss, 95636K reserved, 0K cma-reserved)
+vm-test-run-treeweave-home-manager-module> machine # [    0.390969] devtmpfs: initialized
+vm-test-run-treeweave-home-manager-module> machine # [    0.391965] x86/mm: Memory block size: 128MB
+vm-test-run-treeweave-home-manager-module> machine # [    0.393790] posixtimers hash table entries: 512 (order: 1, 8192 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.394783] futex hash table entries: 256 (16384 bytes on 1 NUMA nodes, total 16 KiB, linear).
+vm-test-run-treeweave-home-manager-module> machine # [    0.395834] pinctrl core: initialized pinctrl subsystem
+vm-test-run-treeweave-home-manager-module> machine # [    0.397093] PM: RTC time: 22:17:31, date: 2026-12-03
+vm-test-run-treeweave-home-manager-module> machine # [    0.400897] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    0.402148] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+vm-test-run-treeweave-home-manager-module> machine # [    0.402777] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+vm-test-run-treeweave-home-manager-module> machine # [    0.403916] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+vm-test-run-treeweave-home-manager-module> machine # [    0.404762] audit: initializing netlink subsys (disabled)
+vm-test-run-treeweave-home-manager-module> machine # [    0.406080] thermal_sys: Registered thermal governor 'fair_share'
+vm-test-run-treeweave-home-manager-module> machine # [    0.406083] thermal_sys: Registered thermal governor 'bang_bang'
+vm-test-run-treeweave-home-manager-module> machine # [    0.406754] thermal_sys: Registered thermal governor 'step_wise'
+vm-test-run-treeweave-home-manager-module> machine # [    0.407757] audit: type=2000 audit(1796336251.800:1): state=initialized audit_enabled=0 res=1
+vm-test-run-treeweave-home-manager-module> machine # [    0.409756] thermal_sys: Registered thermal governor 'user_space'
+vm-test-run-treeweave-home-manager-module> machine # [    0.409758] thermal_sys: Registered thermal governor 'power_allocator'
+vm-test-run-treeweave-home-manager-module> machine # [    0.410774] cpuidle: using governor menu
+vm-test-run-treeweave-home-manager-module> machine # [    0.413900] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+vm-test-run-treeweave-home-manager-module> machine # [    0.415051] PCI: Using configuration type 1 for base access
+vm-test-run-treeweave-home-manager-module> machine # [    0.415755] PCI: Using configuration type 1 for extended access
+vm-test-run-treeweave-home-manager-module> machine # [    0.416984] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+vm-test-run-treeweave-home-manager-module> machine # [    0.422001] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+vm-test-run-treeweave-home-manager-module> machine # [    0.422753] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+vm-test-run-treeweave-home-manager-module> machine # [    0.427753] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+vm-test-run-treeweave-home-manager-module> machine # [    0.428753] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+vm-test-run-treeweave-home-manager-module> machine # [    0.439197] ACPI: Added _OSI(Module Device)
+vm-test-run-treeweave-home-manager-module> machine # [    0.439754] ACPI: Added _OSI(Processor Device)
+vm-test-run-treeweave-home-manager-module> machine # [    0.444496] ACPI: Added _OSI(Processor Aggregator Device)
+vm-test-run-treeweave-home-manager-module> machine # [    0.449882] ACPI: 1 ACPI AML tables successfully acquired and loaded
+vm-test-run-treeweave-home-manager-module> machine # [    0.456111] ACPI: Interpreter enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.456770] ACPI: PM: (supports S0 S3 S4 S5)
+vm-test-run-treeweave-home-manager-module> machine # [    0.459752] ACPI: Using IOAPIC for interrupt routing
+vm-test-run-treeweave-home-manager-module> machine # [    0.460775] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+vm-test-run-treeweave-home-manager-module> machine # [    0.463752] PCI: Using E820 reservations for host bridge windows
+vm-test-run-treeweave-home-manager-module> machine # [    0.464909] ACPI: Enabled 2 GPEs in block 00 to 0F
+vm-test-run-treeweave-home-manager-module> machine # [    0.473095] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+vm-test-run-treeweave-home-manager-module> machine # [    0.473761] acpi PNP0A03:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI HPX-Type3]
+vm-test-run-treeweave-home-manager-module> machine # [    0.475176] acpiphp: Slot [3] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.475800] acpiphp: Slot [4] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.476791] acpiphp: Slot [5] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.477787] acpiphp: Slot [6] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.478824] acpiphp: Slot [7] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.479801] acpiphp: Slot [8] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.480787] acpiphp: Slot [9] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.481787] acpiphp: Slot [10] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.482786] acpiphp: Slot [11] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.483800] acpiphp: Slot [12] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.484787] acpiphp: Slot [13] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.485786] acpiphp: Slot [14] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.486786] acpiphp: Slot [15] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.487799] acpiphp: Slot [16] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.488787] acpiphp: Slot [17] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.489786] acpiphp: Slot [18] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.490804] acpiphp: Slot [19] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.491793] acpiphp: Slot [20] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.492792] acpiphp: Slot [21] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.493790] acpiphp: Slot [22] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.494804] acpiphp: Slot [23] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.495798] acpiphp: Slot [24] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.496791] acpiphp: Slot [25] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.497790] acpiphp: Slot [26] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.498803] acpiphp: Slot [27] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.499790] acpiphp: Slot [28] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.500790] acpiphp: Slot [29] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.501791] acpiphp: Slot [30] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.502809] acpiphp: Slot [31] registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.503787] PCI host bridge to bus 0000:00
+vm-test-run-treeweave-home-manager-module> machine # [    0.504763] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.505756] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.506756] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.507756] pci_bus 0000:00: root bus resource [mem 0x40000000-0xfebfffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.508755] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.509772] pci_bus 0000:00: root bus resource [bus 00-ff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.511078] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.512640] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.514640] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.516818] pci 0000:00:01.1: BAR 4 [io  0xc1e0-0xc1ef]
+vm-test-run-treeweave-home-manager-module> machine # [    0.517825] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+vm-test-run-treeweave-home-manager-module> machine # [    0.518756] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+vm-test-run-treeweave-home-manager-module> machine # [    0.519756] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+vm-test-run-treeweave-home-manager-module> machine # [    0.520756] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+vm-test-run-treeweave-home-manager-module> machine # [    0.522067] pci 0000:00:01.2: [8086:7020] type 00 class 0x0c0300 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.523818] pci 0000:00:01.2: BAR 4 [io  0xc100-0xc11f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.525965] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.527375] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+vm-test-run-treeweave-home-manager-module> machine # [    0.528771] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+vm-test-run-treeweave-home-manager-module> machine # [    0.530160] pci 0000:00:02.0: [1234:1111] type 00 class 0x030000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.532830] pci 0000:00:02.0: BAR 0 [mem 0xfd000000-0xfdffffff pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.533781] pci 0000:00:02.0: BAR 2 [mem 0xfebd0000-0xfebd0fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.534822] pci 0000:00:02.0: ROM [mem 0xfebc0000-0xfebcffff pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.535988] pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.537807] pci 0000:00:03.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.540766] pci 0000:00:03.0: BAR 0 [io  0xc120-0xc13f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.541767] pci 0000:00:03.0: BAR 1 [mem 0xfebd1000-0xfebd1fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.542805] pci 0000:00:03.0: BAR 4 [mem 0xfe000000-0xfe003fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.543767] pci 0000:00:03.0: ROM [mem 0xfeb40000-0xfeb7ffff pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.546899] pci 0000:00:04.0: [1af4:1005] type 00 class 0x00ff00 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.549766] pci 0000:00:04.0: BAR 0 [io  0xc140-0xc15f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.550772] pci 0000:00:04.0: BAR 1 [mem 0xfebd2000-0xfebd2fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.551812] pci 0000:00:04.0: BAR 4 [mem 0xfe004000-0xfe007fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.554842] pci 0000:00:05.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.557491] pci 0000:00:05.0: BAR 0 [io  0xc080-0xc0bf]
+vm-test-run-treeweave-home-manager-module> machine # [    0.558772] pci 0000:00:05.0: BAR 1 [mem 0xfebd3000-0xfebd3fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.559810] pci 0000:00:05.0: BAR 4 [mem 0xfe008000-0xfe00bfff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.562797] pci 0000:00:06.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.565767] pci 0000:00:06.0: BAR 0 [io  0xc160-0xc17f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.566769] pci 0000:00:06.0: BAR 1 [mem 0xfebd4000-0xfebd4fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.567805] pci 0000:00:06.0: BAR 4 [mem 0xfe00c000-0xfe00ffff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.570779] pci 0000:00:07.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.573724] pci 0000:00:07.0: BAR 0 [io  0xc180-0xc19f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.574767] pci 0000:00:07.0: BAR 1 [mem 0xfebd5000-0xfebd5fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.575817] pci 0000:00:07.0: BAR 4 [mem 0xfe010000-0xfe013fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.579807] pci 0000:00:08.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.582766] pci 0000:00:08.0: BAR 0 [io  0xc000-0xc07f]
+vm-test-run-treeweave-home-manager-module> machine # [    0.583772] pci 0000:00:08.0: BAR 1 [mem 0xfebd6000-0xfebd6fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.584812] pci 0000:00:08.0: BAR 4 [mem 0xfe014000-0xfe017fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.588023] pci 0000:00:09.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.590767] pci 0000:00:09.0: BAR 0 [io  0xc1a0-0xc1bf]
+vm-test-run-treeweave-home-manager-module> machine # [    0.591767] pci 0000:00:09.0: BAR 1 [mem 0xfebd7000-0xfebd7fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.592806] pci 0000:00:09.0: BAR 4 [mem 0xfe018000-0xfe01bfff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.593767] pci 0000:00:09.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.596886] pci 0000:00:0a.0: [1af4:1052] type 00 class 0x090000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.598779] pci 0000:00:0a.0: BAR 1 [mem 0xfebd8000-0xfebd8fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.599808] pci 0000:00:0a.0: BAR 4 [mem 0xfe01c000-0xfe01ffff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.602875] pci 0000:00:0b.0: [1af4:1003] type 00 class 0x078000 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.605611] pci 0000:00:0b.0: BAR 0 [io  0xc0c0-0xc0ff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.606768] pci 0000:00:0b.0: BAR 1 [mem 0xfebd9000-0xfebd9fff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.607806] pci 0000:00:0b.0: BAR 4 [mem 0xfe020000-0xfe023fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.610804] pci 0000:00:0c.0: [1af4:1005] type 00 class 0x00ff00 conventional PCI endpoint
+vm-test-run-treeweave-home-manager-module> machine # [    0.612767] pci 0000:00:0c.0: BAR 0 [io  0xc1c0-0xc1df]
+vm-test-run-treeweave-home-manager-module> machine # [    0.613767] pci 0000:00:0c.0: BAR 1 [mem 0xfebda000-0xfebdafff]
+vm-test-run-treeweave-home-manager-module> machine # [    0.614806] pci 0000:00:0c.0: BAR 4 [mem 0xfe024000-0xfe027fff 64bit pref]
+vm-test-run-treeweave-home-manager-module> machine # [    0.622918] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+vm-test-run-treeweave-home-manager-module> machine # [    0.623969] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+vm-test-run-treeweave-home-manager-module> machine # [    0.624942] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+vm-test-run-treeweave-home-manager-module> machine # [    0.625943] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+vm-test-run-treeweave-home-manager-module> machine # [    0.626854] ACPI: PCI: Interrupt link LNKS configured for IRQ 9
+vm-test-run-treeweave-home-manager-module> machine # [    0.628888] iommu: Default domain type: Translated
+vm-test-run-treeweave-home-manager-module> machine # [    0.629763] iommu: DMA domain TLB invalidation policy: lazy mode
+vm-test-run-treeweave-home-manager-module> machine # [    0.631037] ACPI: bus type USB registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.631815] usbcore: registered new interface driver usbfs
+vm-test-run-treeweave-home-manager-module> machine # [    0.632785] usbcore: registered new interface driver hub
+vm-test-run-treeweave-home-manager-module> machine # [    0.633764] usbcore: registered new device driver usb
+vm-test-run-treeweave-home-manager-module> machine # [    0.635671] NetLabel: Initializing
+vm-test-run-treeweave-home-manager-module> machine # [    0.636548] NetLabel:  domain hash size = 128
+vm-test-run-treeweave-home-manager-module> machine # [    0.637753] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+vm-test-run-treeweave-home-manager-module> machine # [    0.638793] NetLabel:  unlabeled traffic allowed by default
+vm-test-run-treeweave-home-manager-module> machine # [    0.639769] PCI: Using ACPI for IRQ routing
+vm-test-run-treeweave-home-manager-module> machine # [    0.641364] pci 0000:00:02.0: vgaarb: setting as boot VGA device
+vm-test-run-treeweave-home-manager-module> machine # [    0.641747] pci 0000:00:02.0: vgaarb: bridge control possible
+vm-test-run-treeweave-home-manager-module> machine # [    0.641747] pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+vm-test-run-treeweave-home-manager-module> machine # [    0.641754] vgaarb: loaded
+vm-test-run-treeweave-home-manager-module> machine # [    0.642890] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+vm-test-run-treeweave-home-manager-module> machine # [    0.643753] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+vm-test-run-treeweave-home-manager-module> machine # [    0.649829] clocksource: Switched to clocksource kvm-clock
+vm-test-run-treeweave-home-manager-module> machine # [    0.654362] pnp: PnP ACPI init
+vm-test-run-treeweave-home-manager-module> machine # [    0.655971] pnp: PnP ACPI: found 5 devices
+vm-test-run-treeweave-home-manager-module> machine # [    0.664395] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.666928] clocksource: Switched to clocksource acpi_pm
+vm-test-run-treeweave-home-manager-module> machine # [    0.668650] NET: Registered PF_INET protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    0.670340] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.689823] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.692380] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.694689] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.696953] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.699088] TCP: Hash tables configured (established 8192 bind 8192)
+vm-test-run-treeweave-home-manager-module> machine # [    0.700998] MPTCP token hash table entries: 1024 (order: 3, 24576 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.703201] UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.705197] UDP-Lite hash table entries: 512 (order: 3, 32768 bytes, linear)
+vm-test-run-treeweave-home-manager-module> machine # [    0.707316] NET: Registered PF_UNIX/PF_LOCAL protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    0.709067] NET: Registered PF_XDP protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    0.710584] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.712393] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.714228] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.716252] pci_bus 0000:00: resource 7 [mem 0x40000000-0xfebfffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.718334] pci_bus 0000:00: resource 8 [mem 0x100000000-0x17fffffff window]
+vm-test-run-treeweave-home-manager-module> machine # [    0.720497] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+vm-test-run-treeweave-home-manager-module> machine # [    0.722287] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+vm-test-run-treeweave-home-manager-module> machine # [    0.725923] ACPI: \_SB_.LNKD: Enabled at IRQ 11
+vm-test-run-treeweave-home-manager-module> machine # [    0.729453] PCI: CLS 0 bytes, default 64
+vm-test-run-treeweave-home-manager-module> machine # [    0.731073] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x6aaaa638e3b, max_idle_ns: 881590585313 ns
+vm-test-run-treeweave-home-manager-module> machine # [    0.734329] Trying to unpack rootfs image as initramfs...
+vm-test-run-treeweave-home-manager-module> machine # [    0.785248] Initialise system trusted keyrings
+vm-test-run-treeweave-home-manager-module> machine # [    0.788817] workingset: timestamp_bits=40 max_order=18 bucket_order=0
+vm-test-run-treeweave-home-manager-module> machine # [    0.815591] Key type asymmetric registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.819568] Asymmetric key parser 'x509' registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.821249] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)
+vm-test-run-treeweave-home-manager-module> machine # [    0.828735] io scheduler mq-deadline registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.832576] io scheduler kyber registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.837181] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.843566] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+vm-test-run-treeweave-home-manager-module> machine # [    0.850577] Linux agpgart interface v0.103
+vm-test-run-treeweave-home-manager-module> machine # [    0.853620] ACPI: bus type drm_connector registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.858770] usbcore: registered new interface driver usbserial_generic
+vm-test-run-treeweave-home-manager-module> machine # [    0.860691] usbserial: USB Serial support registered for generic
+vm-test-run-treeweave-home-manager-module> machine # [    0.865579] amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.867880] drop_monitor: Initializing network drop monitor service
+vm-test-run-treeweave-home-manager-module> machine # [    0.872788] NET: Registered PF_INET6 protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    0.877857] Segment Routing with IPv6
+vm-test-run-treeweave-home-manager-module> machine # [    0.881572] In-situ OAM (IOAM) with IPv6
+vm-test-run-treeweave-home-manager-module> machine # [    0.883155] IPI shorthand broadcast: enabled
+vm-test-run-treeweave-home-manager-module> machine # [    0.893205] sched_clock: Marking stable (653029389, 239515252)->(1085881486, -193336845)
+vm-test-run-treeweave-home-manager-module> machine # [    0.899758] registered taskstats version 1
+vm-test-run-treeweave-home-manager-module> machine # [    0.901287] Loading compiled-in X.509 certificates
+vm-test-run-treeweave-home-manager-module> machine # [    0.925580] Demotion targets for Node 0: null
+vm-test-run-treeweave-home-manager-module> machine # [    0.929619] Key type .fscrypt registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.930862] Key type fscrypt-provisioning registered
+vm-test-run-treeweave-home-manager-module> machine # [    0.935700] ima: No TPM chip found, activating TPM-bypass!
+vm-test-run-treeweave-home-manager-module> machine # [    0.937343] ima: Allocated hash algorithm: sha1
+vm-test-run-treeweave-home-manager-module> machine # [    0.940606] ima: No architecture policies found
+vm-test-run-treeweave-home-manager-module> machine # [    0.943562] PM:   Magic number: 6:317:299
+vm-test-run-treeweave-home-manager-module> machine # [    0.947823] RAS: Correctable Errors collector initialized.
+vm-test-run-treeweave-home-manager-module> machine # [    0.959709] clk: Disabling unused clocks
+vm-test-run-treeweave-home-manager-module> machine # [    0.960956] PM: genpd: Disabling unused power domains
+vm-test-run-treeweave-home-manager-module> machine # [    1.111007] Freeing initrd memory: 27136K
+vm-test-run-treeweave-home-manager-module> machine # [    1.115210] Freeing unused decrypted memory: 2028K
+vm-test-run-treeweave-home-manager-module> machine # [    1.118823] Freeing unused kernel image (initmem) memory: 3656K
+vm-test-run-treeweave-home-manager-module> machine # [    1.120723] Write protecting the kernel read-only data: 32768k
+vm-test-run-treeweave-home-manager-module> machine # [    1.123580] Freeing unused kernel image (text/rodata gap) memory: 1196K
+vm-test-run-treeweave-home-manager-module> machine # [    1.126051] Freeing unused kernel image (rodata/data gap) memory: 744K
+vm-test-run-treeweave-home-manager-module> machine # [    1.178300] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+vm-test-run-treeweave-home-manager-module> machine # [    1.180237] Run /init as init process
+vm-test-run-treeweave-home-manager-module> machine # [    1.192041] systemd[1]: Inserted module 'autofs4'
+vm-test-run-treeweave-home-manager-module> machine # [    1.208941] fuse: init (API version 7.45)
+vm-test-run-treeweave-home-manager-module> machine # [    1.216684] ACPI: \_SB_.LNKC: Enabled at IRQ 10
+vm-test-run-treeweave-home-manager-module> machine # [    1.225396] ACPI: \_SB_.LNKA: Enabled at IRQ 10
+vm-test-run-treeweave-home-manager-module> machine # [    1.229981] ACPI: \_SB_.LNKB: Enabled at IRQ 11
+vm-test-run-treeweave-home-manager-module> machine # [    1.270414] systemd[1]: Successfully made /usr/ read-only.
+vm-test-run-treeweave-home-manager-module> machine # [    1.607346] systemd[1]: systemd 260.5 running in system mode (+PAM +AUDIT -SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE)
+vm-test-run-treeweave-home-manager-module> machine # [    1.615929] systemd[1]: Detected virtualization kvm.
+vm-test-run-treeweave-home-manager-module> machine # [    1.617475] systemd[1]: Detected architecture x86-64.
+vm-test-run-treeweave-home-manager-module> machine # [    1.619046] systemd[1]: Running in initrd.
+vm-test-run-treeweave-home-manager-module> machine # [    1.620798] systemd[1]: Initializing machine ID from random generator.
+vm-test-run-treeweave-home-manager-module> machine # [    1.622836] systemd[1]: Hostname set to <machine>.
+vm-test-run-treeweave-home-manager-module> machine # [    1.678666] systemd[1]: Queued start job for default target Initrd Default Target.
+vm-test-run-treeweave-home-manager-module> machine # [    1.683206] systemd[1]: Created slice Slice /system/modprobe.
+vm-test-run-treeweave-home-manager-module> machine # [    1.685295] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+vm-test-run-treeweave-home-manager-module> machine # [    1.687744] systemd[1]: Expecting device /dev/disk/by-label/nixos...
+vm-test-run-treeweave-home-manager-module> machine # [    1.689694] systemd[1]: Reached target Path Units.
+vm-test-run-treeweave-home-manager-module> machine # [    1.691238] systemd[1]: Reached target Slice Units.
+vm-test-run-treeweave-home-manager-module> machine # [    1.692881] systemd[1]: Reached target Swaps.
+vm-test-run-treeweave-home-manager-module> machine # [    1.694311] systemd[1]: Reached target Timer Units.
+vm-test-run-treeweave-home-manager-module> machine # [    1.696005] systemd[1]: Listening on D-Bus System Message Bus Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    1.698131] systemd[1]: Listening on Journal Socket (/dev/log).
+vm-test-run-treeweave-home-manager-module> machine # [    1.700129] systemd[1]: Listening on Journal Sockets.
+vm-test-run-treeweave-home-manager-module> machine # [    1.701963] systemd[1]: Listening on udev Control Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    1.703793] systemd[1]: Listening on udev Kernel Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    1.705511] systemd[1]: Reached target Socket Units.
+vm-test-run-treeweave-home-manager-module> machine # [    1.708231] systemd[1]: Starting Create List of Static Device Nodes...
+vm-test-run-treeweave-home-manager-module> machine # [    1.714658] systemd[1]: Starting Load Kernel Module 9pnet_virtio...
+vm-test-run-treeweave-home-manager-module> machine # [    1.724028] systemd[1]: Starting Load Kernel Module configfs...
+vm-test-run-treeweave-home-manager-module> machine # [    1.739372] systemd[1]: Starting Journal Service...
+vm-test-run-treeweave-home-manager-module> machine # [    1.756648] systemd[1]: Starting Load Kernel Modules...
+vm-test-run-treeweave-home-manager-module> machine # [    1.763120] netfs: FS-Cache loaded
+vm-test-run-treeweave-home-manager-module> machine # [    1.764637] systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-treeweave-home-manager-module> machine # [    1.779651] systemd[1]: Starting Coldplug All udev Devices...
+vm-test-run-treeweave-home-manager-module> machine # [    1.783123] 9pnet: Installing 9P2000 support
+vm-test-run-treeweave-home-manager-module> machine # [    1.804107] systemd-journald[67]: Collecting audit messages is disabled.
+vm-test-run-treeweave-home-manager-module> machine # [    1.809298] systemd[1]: Finished Create List of Static Device Nodes.
+vm-test-run-treeweave-home-manager-module> machine # [    1.816386] systemd[1]: modprobe@9pnet_virtio.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    1.829205] systemd[1]: Finished Load Kernel Module 9pnet_virtio.
+vm-test-run-treeweave-home-manager-module> machine # [    1.832658] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+vm-test-run-treeweave-home-manager-module> machine # [    1.841112] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    1.850239] systemd[1]: Finished Load Kernel Module configfs.
+vm-test-run-treeweave-home-manager-module> machine # [    1.852202] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+vm-test-run-treeweave-home-manager-module> machine # [    1.872401] systemd[1]: Kernel Configuration File System skipped, unmet condition check ConditionPathExists=/sys/kernel/config
+vm-test-run-treeweave-home-manager-module> machine # [    1.886812] systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+vm-test-run-treeweave-home-manager-module> machine # [    1.927661] systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+vm-test-run-treeweave-home-manager-module> machine # [    1.940814] systemd[1]: Starting Create Static Device Nodes in /dev...
+vm-test-run-treeweave-home-manager-module> machine # [    1.959663] systemd[1]: Finished Load Kernel Modules.
+vm-test-run-treeweave-home-manager-module> machine # [    1.970837] systemd[1]: Starting Apply Kernel Variables...
+vm-test-run-treeweave-home-manager-module> machine # [    1.998769] systemd[1]: Finished Create Static Device Nodes in /dev.
+vm-test-run-treeweave-home-manager-module> machine # [    2.009025] systemd[1]: Reached target Preparation for Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    2.019672] systemd[1]: Reached target Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    2.028860] systemd[1]: Starting Rule-based Manager for Device Events and Files...
+vm-test-run-treeweave-home-manager-module> machine # [    1.795803] systemd-modules-load[68]: Inserted module 'dm_mod'
+vm-test-run-treeweave-home-manager-module> machine # [    1.799784] systemd-modules-load[68]: Inserted module 'virtio_balloon'
+vm-test-run-treeweave-home-manager-module> machine # [    1.802433] systemd-modules-load[68]: Inserted module 'virtio_gpu'
+vm-test-run-treeweave-home-manager-module> machine # [    2.047807] systemd[1]: Started Journal Service.
+vm-test-run-treeweave-home-manager-module> machine # [    1.822163] systemd[1]: Finished Apply Kernel Variables.
+vm-test-run-treeweave-home-manager-module> machine # [    1.840164] systemd[1]: Starting Create System Files and Directories...
+vm-test-run-treeweave-home-manager-module> machine # [    1.864462] systemd-udevd[74]: Using default interface naming scheme 'v260'.
+vm-test-run-treeweave-home-manager-module> machine # [    1.874733] systemd[1]: Finished Create System Files and Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    1.909155] systemd[1]: Started Rule-based Manager for Device Events and Files.
+vm-test-run-treeweave-home-manager-module> machine # [    2.017161] systemd[1]: Finished Coldplug All udev Devices.
+vm-test-run-treeweave-home-manager-module> machine # [    2.018713] systemd[1]: Reached target System Initialization.
+vm-test-run-treeweave-home-manager-module> machine # [    2.021339] systemd[1]: Reached target Basic System.
+vm-test-run-treeweave-home-manager-module> machine # [    2.519303] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+vm-test-run-treeweave-home-manager-module> machine # [    2.554391] serio: i8042 KBD port at 0x60,0x64 irq 1
+vm-test-run-treeweave-home-manager-module> machine # [    2.557583] uhci_hcd 0000:00:01.2: UHCI Host Controller
+vm-test-run-treeweave-home-manager-module> machine # [    2.558872] uhci_hcd 0000:00:01.2: new USB bus registered, assigned bus number 1
+vm-test-run-treeweave-home-manager-module> machine # [    2.570580] serio: i8042 AUX port at 0x60,0x64 irq 12
+vm-test-run-treeweave-home-manager-module> machine # [    2.584332] uhci_hcd 0000:00:01.2: detected 2 ports
+vm-test-run-treeweave-home-manager-module> machine # [    2.592026] virtio_blk virtio5: 1/0/0 default/read/poll queues
+vm-test-run-treeweave-home-manager-module> machine # [    2.596482] uhci_hcd 0000:00:01.2: irq 11, io port 0x0000c100
+vm-test-run-treeweave-home-manager-module> machine # [    2.601051] SCSI subsystem initialized
+vm-test-run-treeweave-home-manager-module> machine # [    2.614628] usb usb1: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 6.18
+vm-test-run-treeweave-home-manager-module> machine # [    2.616584] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+vm-test-run-treeweave-home-manager-module> machine # [    2.619809] virtio_blk virtio5: [vda] 2097152 512-byte logical blocks (1.07 GB/1.00 GiB)
+vm-test-run-treeweave-home-manager-module> machine # [    2.647579] usb usb1: Product: UHCI Host Controller
+vm-test-run-treeweave-home-manager-module> machine # [    2.657581] usb usb1: Manufacturer: Linux 6.18.66 uhci_hcd
+vm-test-run-treeweave-home-manager-module> machine # [    2.667583] usb usb1: SerialNumber: 0000:00:01.2
+vm-test-run-treeweave-home-manager-module> machine # [    2.677722] hub 1-0:1.0: USB hub found
+vm-test-run-treeweave-home-manager-module> machine # [    2.684949] hub 1-0:1.0: 2 ports detected
+vm-test-run-treeweave-home-manager-module> machine # [    2.491110] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-treeweave-home-manager-module> machine # [    2.499365] (udev-worker)[93]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-treeweave-home-manager-module> machine # [    2.508421] (udev-worker)[85]: eth1: Config file /etc/systemd/network/40-eth1.link is applied to device based on potentially unpredictable interface name.
+vm-test-run-treeweave-home-manager-module> machine # [    2.513483] (udev-worker)[85]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-treeweave-home-manager-module> machine # [    2.786320] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input0
+vm-test-run-treeweave-home-manager-module> machine # [    2.552417] systemd-vconsole-setup[98]: Configuration of first virtual console was skipped, ignoring remaining ones.
+vm-test-run-treeweave-home-manager-module> machine # [    2.557864] systemd[1]: Finished Virtual Console Setup.
+vm-test-run-treeweave-home-manager-module> machine # [    2.574425] systemd[1]: Found device /dev/disk/by-label/nixos.
+vm-test-run-treeweave-home-manager-module> machine # [    2.578472] systemd[1]: Reached target Initrd Root Device.
+vm-test-run-treeweave-home-manager-module> machine # [    2.585312] systemd[1]: Starting File System Check on /dev/disk/by-label/nixos...
+vm-test-run-treeweave-home-manager-module> machine # [    2.828623] scsi host0: ata_piix
+vm-test-run-treeweave-home-manager-module> machine # [    2.836700] scsi host1: ata_piix
+vm-test-run-treeweave-home-manager-module> machine # [    2.848759] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc1e0 irq 14 lpm-pol 0
+vm-test-run-treeweave-home-manager-module> machine # [    2.856678] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc1e8 irq 15 lpm-pol 0
+vm-test-run-treeweave-home-manager-module> machine # [    2.620807] systemd-fsck[111]: nixos: clean, 12/65536 files, 13019/262144 blocks
+vm-test-run-treeweave-home-manager-module> machine # [    2.638620] systemd[1]: Finished File System Check on /dev/disk/by-label/nixos.
+vm-test-run-treeweave-home-manager-module> machine # [    2.645108] systemd[1]: Mounting /sysroot...
+vm-test-run-treeweave-home-manager-module> machine # [    2.917599] usb 1-1: new full-speed USB device number 2 using uhci_hcd
+vm-test-run-treeweave-home-manager-module> machine # [    3.014073] ata2: found unknown device (class 0)
+vm-test-run-treeweave-home-manager-module> machine # [    3.016139] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+vm-test-run-treeweave-home-manager-module> machine # [    3.019071] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+vm-test-run-treeweave-home-manager-module> machine # [    3.069310] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+vm-test-run-treeweave-home-manager-module> machine # [    3.085569] usb 1-1: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+vm-test-run-treeweave-home-manager-module> machine # [    3.087467] usb 1-1: New USB device strings: Mfr=1, Product=3, SerialNumber=10
+vm-test-run-treeweave-home-manager-module> machine # [    3.091571] usb 1-1: Product: QEMU USB Tablet
+vm-test-run-treeweave-home-manager-module> machine # [    3.093715] usb 1-1: Manufacturer: QEMU
+vm-test-run-treeweave-home-manager-module> machine # [    3.096712] usb 1-1: SerialNumber: 28754-0000:00:01.2-1
+vm-test-run-treeweave-home-manager-module> machine # [    3.100230] cdrom: Uniform CD-ROM driver Revision: 3.20
+vm-test-run-treeweave-home-manager-module> machine # [    3.138283] hid: raw HID events driver (C) Jiri Kosina
+vm-test-run-treeweave-home-manager-module> machine # [    3.143418] EXT4-fs (vda): mounted filesystem 650cc588-f14e-41fb-8bd0-f2a026ef134a r/w with ordered data mode. Quota mode: none.
+vm-test-run-treeweave-home-manager-module> machine # [    2.912931] systemd[1]: Mounted /sysroot.
+vm-test-run-treeweave-home-manager-module> machine # [    2.914792] systemd[1]: Reached target Initrd Root File System.
+vm-test-run-treeweave-home-manager-module> machine # [    2.918862] systemd[1]: Starting Mountpoints Configured in the Real Root...
+vm-test-run-treeweave-home-manager-module> machine # [    3.172012] usbcore: registered new interface driver usbhid
+vm-test-run-treeweave-home-manager-module> machine # [    3.173379] usbhid: USB HID core driver
+vm-test-run-treeweave-home-manager-module> machine # [    2.940142] systemd-sysroot-fstab-check[123]: /sysroot should be mounted in the initrd, will request daemon-reload.
+vm-test-run-treeweave-home-manager-module> machine # [    2.948419] systemd[1]: Reload requested from client PID 123 ('systemd-sysroot') (unit initrd-parse-etc.service)...
+vm-test-run-treeweave-home-manager-module> machine # [    2.952276] systemd[1]: Reloading...
+vm-test-run-treeweave-home-manager-module> machine # [    3.214756] input: QEMU QEMU USB Tablet as /devices/pci0000:00/0000:00:01.2/usb1/1-1/1-1:1.0/0003:0627:0001.0001/input/input2
+vm-test-run-treeweave-home-manager-module> machine # [    3.221958] hid-generic 0003:0627:0001.0001: input,hidraw0: USB HID v0.01 Mouse [QEMU QEMU USB Tablet] on usb-0000:00:01.2-1/input0
+vm-test-run-treeweave-home-manager-module> machine # [    3.104626] systemd[1]: Reloading finished in 152 ms.
+vm-test-run-treeweave-home-manager-module> machine # [    3.113807] systemd-sysroot-fstab-check[123]: Requesting initrd-fs.target/start/replace...
+vm-test-run-treeweave-home-manager-module> machine # [    3.120197] systemd-sysroot-fstab-check[123]: Requesting swap.target/start/replace...
+vm-test-run-treeweave-home-manager-module> machine # [    3.126470] systemd[1]: initrd-parse-etc.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.129157] systemd[1]: Finished Mountpoints Configured in the Real Root.
+vm-test-run-treeweave-home-manager-module> machine # [    3.131162] systemd[1]: initrd-parse-etc.service: Triggering OnSuccess= dependencies.
+vm-test-run-treeweave-home-manager-module> machine # [    3.137529] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+vm-test-run-treeweave-home-manager-module> machine # [    3.562296] systemd[1]: Mounting /sysroot/nix/.ro-store...
+vm-test-run-treeweave-home-manager-module> machine # [    3.566105] systemd[1]: Mounting /sysroot/nix/.rw-store...
+vm-test-run-treeweave-home-manager-module> machine # [    3.571957] systemd[1]: Mounting /sysroot/run...
+vm-test-run-treeweave-home-manager-module> machine # [    3.577195] systemd[1]: Mounting /sysroot/tmp/shared...
+vm-test-run-treeweave-home-manager-module> machine # [    3.583194] systemd[1]: Mounting /sysroot/tmp/xchg...
+vm-test-run-treeweave-home-manager-module> machine # [    3.844390] 9p: Installing v9fs 9p2000 file system support
+vm-test-run-treeweave-home-manager-module> machine # [    3.611395] systemd[1]: Mounted /sysroot/nix/.rw-store.
+vm-test-run-treeweave-home-manager-module> machine # [    3.619899] systemd[1]: Mounted /sysroot/nix/.ro-store.
+vm-test-run-treeweave-home-manager-module> machine # [    3.624843] systemd[1]: Mounted /sysroot/run.
+vm-test-run-treeweave-home-manager-module> machine # [    3.627193] systemd[1]: Mounted /sysroot/tmp/shared.
+vm-test-run-treeweave-home-manager-module> machine # [    3.629276] systemd[1]: Mounted /sysroot/tmp/xchg.
+vm-test-run-treeweave-home-manager-module> machine # [    3.635323] systemd[1]: Starting rw-sysroot-nix-store.service...
+vm-test-run-treeweave-home-manager-module> machine # [    3.646791] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.649360] systemd[1]: Finished rw-sysroot-nix-store.service.
+vm-test-run-treeweave-home-manager-module> machine # [    3.652817] systemd[1]: Mounting /sysroot/nix/store...
+vm-test-run-treeweave-home-manager-module> machine # [    3.674823] systemd[1]: Mounted /sysroot/nix/store.
+vm-test-run-treeweave-home-manager-module> machine # [    3.677216] systemd[1]: Reached target Initrd File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    3.679707] systemd[1]: Starting Find NixOS closure...
+vm-test-run-treeweave-home-manager-module> machine # [    3.684192] systemd[1]: Starting Create Volatile Files and Directories in the Real Root...
+vm-test-run-treeweave-home-manager-module> machine # [    3.704336] systemd[1]: Finished Create Volatile Files and Directories in the Real Root.
+vm-test-run-treeweave-home-manager-module> machine # [    3.714482] systemd[1]: Finished Find NixOS closure.
+vm-test-run-treeweave-home-manager-module> machine # [    3.716607] systemd[1]: Reached target Initrd Default Target.
+vm-test-run-treeweave-home-manager-module> machine # [    3.719190] systemd[1]: Starting Cleaning Up and Shutting Down Daemons...
+vm-test-run-treeweave-home-manager-module> machine # [    3.737980] systemd[1]: initrd-cleanup.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.740449] systemd[1]: Finished Cleaning Up and Shutting Down Daemons.
+vm-test-run-treeweave-home-manager-module> machine # [    3.744176] systemd[1]: Stopped target Initrd Default Target.
+vm-test-run-treeweave-home-manager-module> machine # [    3.745788] systemd[1]: Stopped target Basic System.
+vm-test-run-treeweave-home-manager-module> machine # [    3.748235] systemd[1]: Stopped target Initrd Root Device.
+vm-test-run-treeweave-home-manager-module> machine # [    3.749695] systemd[1]: Stopped target Path Units.
+vm-test-run-treeweave-home-manager-module> machine # [    3.751111] systemd[1]: systemd-ask-password-console.path: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.753469] systemd[1]: Stopped Dispatch Password Requests to Console Directory Watch.
+vm-test-run-treeweave-home-manager-module> machine # [    3.756262] systemd[1]: Stopped target Slice Units.
+vm-test-run-treeweave-home-manager-module> machine # [    3.757677] systemd[1]: Stopped target Socket Units.
+vm-test-run-treeweave-home-manager-module> machine # [    3.759564] systemd[1]: Stopped target System Initialization.
+vm-test-run-treeweave-home-manager-module> machine # [    3.762221] systemd[1]: Stopped target Swaps.
+vm-test-run-treeweave-home-manager-module> machine # [    3.763447] systemd[1]: Stopped target Timer Units.
+vm-test-run-treeweave-home-manager-module> machine # [    3.764829] systemd[1]: dbus.socket: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.766412] systemd[1]: Closed D-Bus System Message Bus Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    3.769221] systemd[1]: initrd-find-nixos-closure.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.771142] systemd[1]: Stopped Find NixOS closure.
+vm-test-run-treeweave-home-manager-module> machine # [    3.772493] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+vm-test-run-treeweave-home-manager-module> machine # [    3.776630] systemd[1]: Starting rw-sysroot-nix-store.service...
+vm-test-run-treeweave-home-manager-module> machine # [    3.778279] systemd[1]: systemd-sysctl.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.781081] systemd[1]: Stopped Apply Kernel Variables.
+vm-test-run-treeweave-home-manager-module> machine # [    3.782507] systemd[1]: systemd-modules-load.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.785370] systemd[1]: Stopped Load Kernel Modules.
+vm-test-run-treeweave-home-manager-module> machine # [    3.787465] systemd[1]: systemd-tmpfiles-setup-sysroot.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.789759] systemd[1]: Stopped Create Volatile Files and Directories in the Real Root.
+vm-test-run-treeweave-home-manager-module> machine # [    3.793509] systemd[1]: systemd-tmpfiles-setup.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.795357] systemd[1]: Stopped Create System Files and Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    3.797239] systemd[1]: Stopped target Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    3.799745] systemd[1]: Stopped target Preparation for Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    3.801845] systemd[1]: systemd-udev-trigger.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.804198] systemd[1]: Stopped Coldplug All udev Devices.
+vm-test-run-treeweave-home-manager-module> machine # [    3.807596] systemd[1]: Stopping Rule-based Manager for Device Events and Files...
+vm-test-run-treeweave-home-manager-module> machine # [    3.809907] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.814497] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-treeweave-home-manager-module> machine # [    3.818103] systemd[1]: systemd-udevd.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.821131] systemd[1]: Stopped Rule-based Manager for Device Events and Files.
+vm-test-run-treeweave-home-manager-module> machine # [    3.822915] systemd[1]: systemd-udevd-control.socket: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.824925] systemd[1]: Closed udev Control Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    3.827647] systemd[1]: Starting Cleanup udev Database...
+vm-test-run-treeweave-home-manager-module> machine # [    3.830233] systemd[1]: systemd-tmpfiles-setup-dev.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.832213] systemd[1]: Stopped Create Static Device Nodes in /dev.
+vm-test-run-treeweave-home-manager-module> machine # [    3.833934] systemd[1]: systemd-tmpfiles-setup-dev-early.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.836221] systemd[1]: Stopped Create Static Device Nodes in /dev gracefully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.838235] systemd[1]: kmod-static-nodes.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.840962] systemd[1]: Stopped Create List of Static Device Nodes.
+vm-test-run-treeweave-home-manager-module> machine # [    3.842624] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.846571] systemd[1]: Finished rw-sysroot-nix-store.service.
+vm-test-run-treeweave-home-manager-module> machine # [    3.861149] systemd[1]: initrd-udevadm-cleanup-db.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    3.864100] systemd[1]: Finished Cleanup udev Database.
+vm-test-run-treeweave-home-manager-module> machine # [    3.865823] systemd[1]: Reached target Switch Root.
+vm-test-run-treeweave-home-manager-module> machine # [    3.868192] systemd[1]: Starting NixOS Activation...
+vm-test-run-treeweave-home-manager-module> machine # [    3.984121] initrd-nixos-activation-start[176]: booting system configuration /nix/store/71xi21fxv2d4amlcslvlm0ybyqali9r2-nixos-system-machine-test
+vm-test-run-treeweave-home-manager-module> machine # [    4.027404] initrd-nixos-activation-start[176]: running activation script...
+vm-test-run-treeweave-home-manager-module> machine # [    4.328385] initrd-nixos-activation-start[199]: setting up /etc...
+vm-test-run-treeweave-home-manager-module> machine # [    4.528323] systemd[1]: initrd-nixos-activation.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    4.531134] systemd[1]: Finished NixOS Activation.
+vm-test-run-treeweave-home-manager-module> machine # [    4.534062] systemd[1]: Starting Switch Root...
+vm-test-run-treeweave-home-manager-module> machine # [    4.547602] systemd[1]: Switching root.
+vm-test-run-treeweave-home-manager-module> machine # [    4.802135] systemd-journald[67]: Received SIGTERM from PID 1 (systemd).
+vm-test-run-treeweave-home-manager-module> machine # [    4.932515] NET: Registered PF_VSOCK protocol family
+vm-test-run-treeweave-home-manager-module> machine # [    5.299018] systemd[1]: systemd 260.5 running in system mode (+PAM +AUDIT -SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE)
+vm-test-run-treeweave-home-manager-module> machine # [    5.305466] systemd[1]: Detected virtualization kvm.
+vm-test-run-treeweave-home-manager-module> machine # [    5.306735] systemd[1]: Detected architecture x86-64.
+vm-test-run-treeweave-home-manager-module> machine # [    5.308010] systemd[1]: Detected first boot.
+vm-test-run-treeweave-home-manager-module> machine # [    5.311503] systemd[1]: Initializing machine ID from random generator.
+vm-test-run-treeweave-home-manager-module> machine # [    5.544540] systemd[1]: bpf-restrict-fs: LSM BPF program attached
+vm-test-run-treeweave-home-manager-module> machine # [    5.644060] systemd[1]: Applying preset policy.
+vm-test-run-treeweave-home-manager-module> machine # [    5.961330] systemd[1]: Populated /etc with preset unit settings.
+vm-test-run-treeweave-home-manager-module> machine # [    6.180701] systemd[1]: initrd-switch-root.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    6.183051] systemd[1]: Stopped initrd-switch-root.service.
+vm-test-run-treeweave-home-manager-module> machine # [    6.186637] systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+vm-test-run-treeweave-home-manager-module> machine # [    6.189865] systemd[1]: Created slice Slice /system/getty.
+vm-test-run-treeweave-home-manager-module> machine # [    6.191939] systemd[1]: Created slice User and Session Slice.
+vm-test-run-treeweave-home-manager-module> machine # [    6.193471] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+vm-test-run-treeweave-home-manager-module> machine # [    6.195497] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+vm-test-run-treeweave-home-manager-module> machine # [    6.197338] systemd[1]: Expecting device /dev/hvc0...
+vm-test-run-treeweave-home-manager-module> machine # [    6.198649] systemd[1]: Expecting device /dev/ttyS0...
+vm-test-run-treeweave-home-manager-module> machine # [    6.199973] systemd[1]: Reached target Local Encrypted Volumes.
+vm-test-run-treeweave-home-manager-module> machine # [    6.201414] systemd[1]: Stopped target initrd-fs.target.
+vm-test-run-treeweave-home-manager-module> machine # [    6.202803] systemd[1]: Stopped target initrd-root-fs.target.
+vm-test-run-treeweave-home-manager-module> machine # [    6.204191] systemd[1]: Stopped target initrd-switch-root.target.
+vm-test-run-treeweave-home-manager-module> machine # [    6.205698] systemd[1]: Reached target Virtual Machines and Containers.
+vm-test-run-treeweave-home-manager-module> machine # [    6.207288] systemd[1]: Reached target Path Units.
+vm-test-run-treeweave-home-manager-module> machine # [    6.208539] systemd[1]: Reached target Remote File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    6.209987] systemd[1]: Reached target Slice Units.
+vm-test-run-treeweave-home-manager-module> machine # [    6.211259] systemd[1]: Reached target Swaps.
+vm-test-run-treeweave-home-manager-module> machine # [    6.214270] systemd[1]: Listening on Process Core Dump Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.216898] systemd[1]: Listening on Credential Encryption/Decryption.
+vm-test-run-treeweave-home-manager-module> machine # [    6.220865] systemd[1]: Starting Journal Log Access Socket...
+vm-test-run-treeweave-home-manager-module> machine # [    6.222969] systemd[1]: Listening on Journal Audit Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.225071] systemd[1]: Listening on Userspace Out-Of-Memory (OOM) Killer Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.227068] systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-treeweave-home-manager-module> machine # [    6.229761] systemd[1]: Listening on udev Control Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.233394] systemd[1]: Mounting Huge Pages File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.237654] systemd[1]: Mounting POSIX Message Queue File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.246679] systemd[1]: Mounting Kernel Debug File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.253735] systemd[1]: Mounting Kernel Trace File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.265501] systemd[1]: Starting Create List of Static Device Nodes...
+vm-test-run-treeweave-home-manager-module> machine # [    6.268750] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+vm-test-run-treeweave-home-manager-module> machine # [    6.286020] systemd[1]: Starting Load Kernel Module configfs...
+vm-test-run-treeweave-home-manager-module> machine # [    6.289927] systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+vm-test-run-treeweave-home-manager-module> machine # [    6.293492] systemd[1]: Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+vm-test-run-treeweave-home-manager-module> machine # [    6.296060] systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+vm-test-run-treeweave-home-manager-module> machine # [    6.308774] systemd[1]: Mounting FUSE Control File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.319718] systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+vm-test-run-treeweave-home-manager-module> machine # [    6.339933] systemd[1]: Starting Journal Service...
+vm-test-run-treeweave-home-manager-module> machine # [    6.353999] systemd[1]: Starting Load Kernel Modules...
+vm-test-run-treeweave-home-manager-module> machine # [    6.364653] systemd[1]: Starting Userspace Out-Of-Memory (OOM) Killer...
+vm-test-run-treeweave-home-manager-module> machine # [    6.375791] systemd[1]: Starting Remount Root and Kernel File Systems...
+vm-test-run-treeweave-home-manager-module> machine # [    6.385383] systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-treeweave-home-manager-module> machine # [    6.408205] systemd-journald[268]: Collecting audit messages is enabled.
+vm-test-run-treeweave-home-manager-module> machine # [    6.412912] systemd[1]: Starting Coldplug All udev Devices...
+vm-test-run-treeweave-home-manager-module> machine # [    6.421459] loop: module loaded
+vm-test-run-treeweave-home-manager-module> machine # [    6.442364] systemd[1]: Listening on Journal Log Access Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.449871] systemd[1]: Mounted Huge Pages File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.452352] EXT4-fs (vda): re-mounted 650cc588-f14e-41fb-8bd0-f2a026ef134a.
+vm-test-run-treeweave-home-manager-module> machine # [    6.457536] systemd[1]: Mounted POSIX Message Queue File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.222331] systemd[1]: Queued start job for default target Multi-User System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.224605] systemd[1]: systemd-journald.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    6.228972] systemd-modules-load[269]: Inserted module 'loop'[    6.470867] systemd[1]: Started Journal Service.
+vm-test-run-treeweave-home-manager-module> machine # 
+vm-test-run-treeweave-home-manager-module> machine # [    6.239403] systemd[1]: Mounted Kernel Debug File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.242487] systemd[1]: Mounted Kernel Trace File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.250738] systemd[1]: Finished Create List of Static Device Nodes.
+vm-test-run-treeweave-home-manager-module> machine # [    6.252397] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    6.256911] systemd[1]: Finished Load Kernel Module configfs.
+vm-test-run-treeweave-home-manager-module> machine # [    6.259788] systemd[1]: Mounted FUSE Control File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.264301] systemd[1]: Finished Load Kernel Modules.
+vm-test-run-treeweave-home-manager-module> machine # [    6.272129] systemd[1]: Finished Remount Root and Kernel File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    6.296910] systemd[1]: Mounting Kernel Configuration File System...
+vm-test-run-treeweave-home-manager-module> machine # [    6.306104] systemd[1]: Starting Firewall...
+vm-test-run-treeweave-home-manager-module> machine # [    6.312281] systemd-oomd[271]: No swap; memory pressure usage will be degraded
+vm-test-run-treeweave-home-manager-module> machine # [    6.325098] systemd[1]: Starting Flush Journal to Persistent Storage...
+vm-test-run-treeweave-home-manager-module> machine # [    6.326804] systemd[1]: Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+vm-test-run-treeweave-home-manager-module> machine # [    6.342407] systemd[1]: Starting Load/Save OS Random Seed...
+vm-test-run-treeweave-home-manager-module> machine # [    6.356788] systemd[1]: Starting Apply Kernel Variables...
+vm-test-run-treeweave-home-manager-module> machine # [    6.373437] systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+vm-test-run-treeweave-home-manager-module> machine # [    6.375495] systemd[1]: TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-treeweave-home-manager-module> machine # [    6.380687] systemd[1]: Started Userspace Out-Of-Memory (OOM) Killer.
+vm-test-run-treeweave-home-manager-module> machine # [    6.682161] systemd-journald[268]: Received client request to flush runtime journal.
+vm-test-run-treeweave-home-manager-module> machine # [    6.730490] systemd[1]: Mounted Kernel Configuration File System.
+vm-test-run-treeweave-home-manager-module> machine # [    6.735408] systemd[1]: Finished Load/Save OS Random Seed.
+vm-test-run-treeweave-home-manager-module> machine # [    6.738496] systemd[1]: Reached target First Boot Complete.
+vm-test-run-treeweave-home-manager-module> machine # [    6.743404] systemd[1]: Finished Apply Kernel Variables.
+vm-test-run-treeweave-home-manager-module> machine # [    6.747177] systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+vm-test-run-treeweave-home-manager-module> machine # [    6.749776] systemd[1]: Starting Create Static Device Nodes in /dev...
+vm-test-run-treeweave-home-manager-module> machine # [    6.754260] systemd[1]: Finished Create Static Device Nodes in /dev.
+vm-test-run-treeweave-home-manager-module> machine # [    6.759140] systemd[1]: Reached target Preparation for Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    6.762241] systemd[1]: Starting Rule-based Manager for Device Events and Files...
+vm-test-run-treeweave-home-manager-module> machine # [    6.764152] systemd[1]: Finished Flush Journal to Persistent Storage.
+vm-test-run-treeweave-home-manager-module> machine # [    6.794577] systemd-udevd[309]: Using default interface naming scheme 'v260'.
+vm-test-run-treeweave-home-manager-module> machine # [    6.923555] systemd[1]: Finished Coldplug All udev Devices.
+vm-test-run-treeweave-home-manager-module> machine # [    6.933122] systemd[1]: Started Rule-based Manager for Device Events and Files.
+vm-test-run-treeweave-home-manager-module> machine # [    6.946354] systemd[1]: Mounting /run/wrappers...
+vm-test-run-treeweave-home-manager-module> machine # [    6.983501] systemd[1]: Mounted /run/wrappers.
+vm-test-run-treeweave-home-manager-module> machine # [    6.987112] systemd[1]: Reached target Local File Systems.
+vm-test-run-treeweave-home-manager-module> machine # [    6.991141] systemd[1]: Listening on Boot Loader Control Service Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    6.998437] systemd[1]: Starting register-nix-paths.service...
+vm-test-run-treeweave-home-manager-module> machine # [    7.007339] systemd[1]: Starting Create SUID/SGID Wrappers...
+vm-test-run-treeweave-home-manager-module> machine # [    7.012193] systemd[1]: Update Boot Loader Random Seed skipped, no trigger condition checks were met.
+vm-test-run-treeweave-home-manager-module> machine # [    7.026120] systemd[1]: Starting Save Transient machine-id to Disk...
+vm-test-run-treeweave-home-manager-module> machine # [    7.043866] systemd[1]: Starting Create System Files and Directories...
+vm-test-run-treeweave-home-manager-module> machine # [    7.142136] systemd[1]: etc-machine\x2did.mount: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    7.155559] systemd[1]: Finished Save Transient machine-id to Disk.
+vm-test-run-treeweave-home-manager-module> machine # [    7.235538] systemd[1]: Finished Create System Files and Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    7.255321] systemd[1]: Starting Rebuild Journal Catalog...
+vm-test-run-treeweave-home-manager-module> machine # [    7.261746] systemd[1]: Starting Record System Boot/Shutdown in UTMP...
+vm-test-run-treeweave-home-manager-module> machine # [    7.368435] systemd[1]: Finished Record System Boot/Shutdown in UTMP.
+vm-test-run-treeweave-home-manager-module> machine # [    7.425318] systemd[1]: Finished Rebuild Journal Catalog.
+vm-test-run-treeweave-home-manager-module> machine # [    7.436718] systemd[1]: Starting Update is Completed...
+vm-test-run-treeweave-home-manager-module> machine # [    7.509835] systemd[1]: Finished Update is Completed.
+vm-test-run-treeweave-home-manager-module> machine # [    7.643549] systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+vm-test-run-treeweave-home-manager-module> machine # [    7.787505] systemd[1]: suid-sgid-wrappers.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    7.794728] systemd[1]: Finished Create SUID/SGID Wrappers.
+vm-test-run-treeweave-home-manager-module> machine # [    7.822424] systemd[1]: Finished Firewall.
+vm-test-run-treeweave-home-manager-module> machine # [    7.895948] systemd[1]: Condition check resulted in /dev/hvc0 being skipped.
+vm-test-run-treeweave-home-manager-module> machine # [    7.951326] systemd[1]: Condition check resulted in /dev/ttyS0 being skipped.
+vm-test-run-treeweave-home-manager-module> machine # [    7.995211] (udev-worker)[405]: eth1: Config file /etc/systemd/network/40-eth1.link is applied to device based on potentially unpredictable interface name.
+vm-test-run-treeweave-home-manager-module> machine # [    8.001326] (udev-worker)[393]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-treeweave-home-manager-module> machine # [    8.006991] (udev-worker)[405]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-treeweave-home-manager-module> machine # [    8.082673] systemd[1]: Finished register-nix-paths.service.
+vm-test-run-treeweave-home-manager-module> machine # [    8.085368] systemd[1]: Reached target System Initialization.
+vm-test-run-treeweave-home-manager-module> machine # [    8.088355] systemd[1]: Started Discard unused filesystem blocks once a week.
+vm-test-run-treeweave-home-manager-module> machine # [    8.092129] systemd[1]: Started Daily Cleanup of Temporary Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    8.095466] systemd[1]: Reached target Timer Units.
+vm-test-run-treeweave-home-manager-module> machine # [    8.097267] systemd[1]: Listening on D-Bus System Message Bus Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    8.099816] systemd[1]: Listening on Nix Daemon Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    8.103108] systemd[1]: Listening on Hostname Service Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    8.104735] systemd[1]: Reached target Socket Units.
+vm-test-run-treeweave-home-manager-module> machine # [    8.107391] systemd[1]: Reached target Basic System.
+vm-test-run-treeweave-home-manager-module> machine # [    8.110809] systemd[1]: Started backdoor.service.
+vm-test-run-treeweave-home-manager-module> machine # [    8.118336] systemd[1]: Starting Home Manager environment for alice...
+vm-test-run-treeweave-home-manager-module> machine # [    8.128621] systemd[1]: Starting Import lastlog data into lastlog2 database...
+vm-test-run-treeweave-home-manager-module> machine # [    8.146506] systemd[1]: Starting Name Service Cache Daemon (nsncd)...
+vm-test-run-treeweave-home-manager-module> machine # [    8.166784] systemd[1]: Starting Post-Boot Actions...
+vm-test-run-treeweave-home-manager-module> machine # [    8.189757] systemd[1]: Started Reset console on configuration changes.
+vm-test-run-treeweave-home-manager-module> machine # connecting to host...
+vm-test-run-treeweave-home-manager-module> machine # [    8.235564] systemd[1]: Starting resolvconf update...
+vm-test-run-treeweave-home-manager-module> machine: Guest shell says: b'Spawning backdoor root shell...\n'
+vm-test-run-treeweave-home-manager-module> machine: connected to guest root shell
+vm-test-run-treeweave-home-manager-module> machine: (connecting took 9.17 seconds)
+vm-test-run-treeweave-home-manager-module> machine: (finished: waiting for the VM to finish booting, in 9.29 seconds)
+vm-test-run-treeweave-home-manager-module> machine # [    8.316622] hm-activate-alice[495]: Starting Home Manager activation
+vm-test-run-treeweave-home-manager-module> machine # [    8.413892] nsncd[497]: Dec 03 22:17:39.992 INFO started, config: Config { ignored_request_types: {}, worker_count: 8, handoff_timeout: 10s }, path: "/var/run/nscd/socket"
+vm-test-run-treeweave-home-manager-module> machine # [    8.420374] systemd[1]: Finished Post-Boot Actions.
+vm-test-run-treeweave-home-manager-module> machine # [    8.423860] systemd[1]: Started Name Service Cache Daemon (nsncd).
+vm-test-run-treeweave-home-manager-module> machine # [    8.427430] systemd[1]: Condition check resulted in Virtio network device being skipped.
+vm-test-run-treeweave-home-manager-module> machine # [    8.432804] systemd[1]: Reached target Host and Network Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    8.434666] systemd[1]: Reached target User and Group Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    8.438323] systemd[1]: Starting D-Bus System Message Bus...
+vm-test-run-treeweave-home-manager-module> machine # [    8.451767] systemd[1]: Starting User Login Management...
+vm-test-run-treeweave-home-manager-module> machine # [    8.466346] systemd[1]: Finished Import lastlog data into lastlog2 database.
+vm-test-run-treeweave-home-manager-module> machine # [    8.589390] systemd[1]: Started Nix Daemon.
+vm-test-run-treeweave-home-manager-module> machine # [    8.655620] dbus-broker-launch[531]: Looking up NSS user entry for 'systemd-timesync'...
+vm-test-run-treeweave-home-manager-module> machine # [    8.675612] dbus-broker-launch[531]: NSS returned no entry for 'systemd-timesync'
+vm-test-run-treeweave-home-manager-module> machine # [    8.678405] dbus-broker-launch[531]: Invalid user-name in /nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/dbus-1/system.d/org.freedesktop.timesync1.conf +16: user="systemd-timesync"
+vm-test-run-treeweave-home-manager-module> machine # [    8.703161] systemd[1]: Stopped target Host and Network Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    8.705668] systemd[1]: Stopping Host and Network Name Lookups...
+vm-test-run-treeweave-home-manager-module> machine # [    8.711116] systemd[1]: Stopped target User and Group Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    8.712921] systemd[1]: Stopping User and Group Name Lookups...
+vm-test-run-treeweave-home-manager-module> machine # [    8.717472] systemd[1]: Stopping Name Service Cache Daemon (nsncd)...
+vm-test-run-treeweave-home-manager-module> machine # [    8.726923] systemd[1]: nscd.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    8.735137] systemd[1]: Stopped Name Service Cache Daemon (nsncd).
+vm-test-run-treeweave-home-manager-module> machine # [    8.752723] systemd[1]: Started D-Bus System Message Bus.
+vm-test-run-treeweave-home-manager-module> machine # [    8.754604] systemd-logind[532]: New seat seat0.
+vm-test-run-treeweave-home-manager-module> machine # [    8.766826] systemd[1]: Started User Login Management.
+vm-test-run-treeweave-home-manager-module> machine # [    8.786128] systemd[1]: Starting linger-users.service...
+vm-test-run-treeweave-home-manager-module> machine # [    8.797532] dbus-broker-launch[531]: Ready
+vm-test-run-treeweave-home-manager-module> machine # [    8.799802] systemd[1]: Starting Name Service Cache Daemon (nsncd)...
+vm-test-run-treeweave-home-manager-module> machine # [    8.855324] nix-daemon[556]: accepted connection from pid 515, user alice
+vm-test-run-treeweave-home-manager-module> machine # [    8.876128] systemd[1]: Finished resolvconf update.
+vm-test-run-treeweave-home-manager-module> machine # [    8.895642] systemd[1]: Reached target Preparation for Network.
+vm-test-run-treeweave-home-manager-module> machine # [    8.908407] systemd[1]: Starting DHCP Client...
+vm-test-run-treeweave-home-manager-module> machine # [    8.922328] systemd[1]: Starting Address configuration of eth1...
+vm-test-run-treeweave-home-manager-module> machine # [    8.949754] nsncd[590]: Dec 03 22:17:40.580 INFO started, config: Config { ignored_request_types: {}, worker_count: 8, handoff_timeout: 10s }, path: "/var/run/nscd/socket"
+vm-test-run-treeweave-home-manager-module> machine # [    8.953867] systemd[1]: Starting Extra networking commands....
+vm-test-run-treeweave-home-manager-module> machine # [    8.960739] systemd[1]: Started Name Service Cache Daemon (nsncd).
+vm-test-run-treeweave-home-manager-module> machine # [    8.976432] systemd[1]: Reached target Host and Network Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    8.978235] systemd[1]: Reached target User and Group Name Lookups.
+vm-test-run-treeweave-home-manager-module> machine # [    9.039551] systemd[1]: linger-users.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [    9.046532] systemd[1]: Finished linger-users.service.
+vm-test-run-treeweave-home-manager-module> machine # [    9.081381] systemd[1]: Created slice Slice /user/1000.
+vm-test-run-treeweave-home-manager-module> machine # [    9.083150] systemd[1]: Starting User Runtime Directory /run/user/1000...
+vm-test-run-treeweave-home-manager-module> machine # [    9.333969] mousedev: PS/2 mouse device common for all mice
+vm-test-run-treeweave-home-manager-module> machine # [    9.335690] input: Power Button as /devices/platform/LNXPWRBN:00/input/input3
+vm-test-run-treeweave-home-manager-module> machine # [    9.380232] ACPI: button: Power Button [PWRF]
+vm-test-run-treeweave-home-manager-module> machine # [    9.397116] rtc_cmos PNP0B00:00: RTC can wake from S4
+vm-test-run-treeweave-home-manager-module> machine # [    9.425235] Floppy drive(s): fd0 is 2.88M AMI BIOS
+vm-test-run-treeweave-home-manager-module> machine # [    9.439056] rtc_cmos PNP0B00:00: registered as rtc0
+vm-test-run-treeweave-home-manager-module> machine # [    9.443161] parport_pc 00:03: reported by Plug and Play ACPI
+vm-test-run-treeweave-home-manager-module> machine # [    9.455324] rtc_cmos PNP0B00:00: setting system clock to 2026-12-03T22:17:41 UTC (1796336261)
+vm-test-run-treeweave-home-manager-module> machine # [    9.468819] parport0: PC-style at 0x378, irq 7 [PCSPP(,...)]
+vm-test-run-treeweave-home-manager-module> machine # [    9.485888] FDC 0 is a S82078B
+vm-test-run-treeweave-home-manager-module> machine # [    9.260380] systemd[1]: Finished User Runtime Directory /run/user/1000.
+vm-test-run-treeweave-home-manager-module> machine # [    9.503846] rtc_cmos PNP0B00:00: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+vm-test-run-treeweave-home-manager-module> machine # [    9.267740] systemd[1]: Starting User Manager for UID 1000...
+vm-test-run-treeweave-home-manager-module> machine # [    9.335620] network-addresses-eth1-start[604]: adding address 192.168.1.1/24... done
+vm-test-run-treeweave-home-manager-module> machine # [    9.350706] (systemd)[627]: pam_unix(systemd-user:session): session opened for user alice(uid=1000) by (uid=0)
+vm-test-run-treeweave-home-manager-module> machine # [    9.629476] bochs-drm 0000:00:02.0: vgaarb: deactivate vga console
+vm-test-run-treeweave-home-manager-module> machine # [    9.393627] systemd-logind[532]: New session '1' of user 'alice' with class 'manager' and type 'unspecified'.
+vm-test-run-treeweave-home-manager-module> machine # [    9.651275] piix4_smbus 0000:00:01.3: SMBus Host Controller at 0x700, revision 0
+vm-test-run-treeweave-home-manager-module> machine # [    9.442147] network-addresses-eth1-start[604]: adding address 2001:db8:1::1/64... done
+vm-test-run-treeweave-home-manager-module> machine # [    9.559725] systemd[1]: Finished Address configuration of eth1.
+vm-test-run-treeweave-home-manager-module> machine # [    9.667829] systemd[627]: Queued start job for default target Main User Target.
+vm-test-run-treeweave-home-manager-module> machine # [    9.699160] systemd[627]: Created slice User Application Slice.
+vm-test-run-treeweave-home-manager-module> machine # [    9.702905] systemd[627]: Started Daily Cleanup of User's Temporary Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    9.715780] systemd[627]: Reached target Paths.
+vm-test-run-treeweave-home-manager-module> machine # [    9.722169] input: QEMU Virtio Keyboard as /devices/pci0000:00/0000:00:0a.0/virtio7/input/input4
+vm-test-run-treeweave-home-manager-module> machine # [    9.720641] systemd[627]: Reached target Timers.
+vm-test-run-treeweave-home-manager-module> machine # [    9.736115] systemd[627]: Starting D-Bus User Message Bus Socket...
+vm-test-run-treeweave-home-manager-module> machine # [    9.723998] i2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD
+vm-test-run-treeweave-home-manager-module> machine # [    9.814811] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input6
+vm-test-run-treeweave-home-manager-module> machine # [    9.755278] systemd[627]: Starting Create User Files and Directories...
+vm-test-run-treeweave-home-manager-module> machine # [    9.771862] systemd[627]: Finished Create User Files and Directories.
+vm-test-run-treeweave-home-manager-module> machine # [    9.801820] systemd[627]: Listening on D-Bus User Message Bus Socket.
+vm-test-run-treeweave-home-manager-module> machine # [    9.806717] systemd[627]: Reached target Sockets.
+vm-test-run-treeweave-home-manager-module> machine # [    9.815192] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input5
+vm-test-run-treeweave-home-manager-module> machine # [    9.958163] Console: switching to colour dummy device 80x25
+vm-test-run-treeweave-home-manager-module> machine # [    9.823143] systemd[627]: Reached target Basic System.
+vm-test-run-treeweave-home-manager-module> machine # [    9.834490] systemd[1]: Started User Manager for UID 1000.
+vm-test-run-treeweave-home-manager-module> machine # [    9.845746] systemd[627]: Starting Run user-specific NixOS activation...
+vm-test-run-treeweave-home-manager-module> machine # [   10.103763] [drm] Found bochs VGA, ID 0xb0c5.
+vm-test-run-treeweave-home-manager-module> machine # [   10.103765] [drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebd0000.
+vm-test-run-treeweave-home-manager-module> machine # [   10.113315] bochs-drm 0000:00:02.0: [drm] Registered 1 planes with drm panic
+vm-test-run-treeweave-home-manager-module> machine # [   10.114344] [drm] Initialized bochs-drm 1.0.0 for 0000:00:02.0 on minor 0
+vm-test-run-treeweave-home-manager-module> machine # [    9.875950] systemd[627]: Finished Run user-specific NixOS activation.
+vm-test-run-treeweave-home-manager-module> machine # [    9.877585] systemd[627]: Reached target Main User Target.
+vm-test-run-treeweave-home-manager-module> machine # [    9.884986] systemd[627]: Startup finished in 451ms.
+vm-test-run-treeweave-home-manager-module> machine # [    9.894743] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-treeweave-home-manager-module> machine # [   10.044429] nix-daemon[556]: accepted connection from pid 640, user alice
+vm-test-run-treeweave-home-manager-module> machine # [   10.188874] fbcon: bochs-drmdrmfb (fb0) is primary device
+vm-test-run-treeweave-home-manager-module> machine # [   10.287912] Console: switching to colour frame buffer device 160x50
+vm-test-run-treeweave-home-manager-module> machine # [   10.307673] bochs-drm 0000:00:02.0: [drm] fb0: bochs-drmdrmfb frame buffer device
+vm-test-run-treeweave-home-manager-module> machine # [   10.111367] systemd[1]: Finished Extra networking commands..
+vm-test-run-treeweave-home-manager-module> machine # [   10.115135] systemd[1]: Reached target Network.
+vm-test-run-treeweave-home-manager-module> machine # [   10.125829] hm-activate-alice[495]: Activating checkFilesChanged
+vm-test-run-treeweave-home-manager-module> machine # [   10.144233] hm-activate-alice[495]: Activating checkLinkTargets
+vm-test-run-treeweave-home-manager-module> machine # [   10.167677] dhcpcd[638]: dhcpcd-10.3.2 starting
+vm-test-run-treeweave-home-manager-module> machine # [   10.285258] systemd-logind[532]: Watching system buttons on /dev/input/event2 (Power Button)
+vm-test-run-treeweave-home-manager-module> machine # [   10.295143] systemd-logind[532]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+vm-test-run-treeweave-home-manager-module> machine # [   10.358743] hm-activate-alice[495]: Activating writeBoundary
+vm-test-run-treeweave-home-manager-module> machine # [   10.378421] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [   10.381506] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-treeweave-home-manager-module> machine # [   10.400089] hm-activate-alice[495]: Activating installPackages
+vm-test-run-treeweave-home-manager-module> machine # [   10.414206] dhcpcd[723]: dev: loaded udev
+vm-test-run-treeweave-home-manager-module> machine # [   10.429177] systemd-logind[532]: Watching system buttons on /dev/input/event3 (QEMU Virtio Keyboard)
+vm-test-run-treeweave-home-manager-module> machine # [   10.431243] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-treeweave-home-manager-module> machine # [   10.680819] ppdev: user-space parallel port driver
+vm-test-run-treeweave-home-manager-module> machine # [   10.693174] 8021q: 802.1Q VLAN Support v1.8
+vm-test-run-treeweave-home-manager-module> machine # [   10.694851] 8021q: adding VLAN 0 to HW filter on device eth1
+vm-test-run-treeweave-home-manager-module> machine # [   10.491170] systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+vm-test-run-treeweave-home-manager-module> machine # [   10.503528] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-treeweave-home-manager-module> machine # [   10.505747] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-treeweave-home-manager-module> machine # [   10.511407] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-treeweave-home-manager-module> machine # [   10.802967] kvm_amd: TSC scaling supported
+vm-test-run-treeweave-home-manager-module> machine # [   10.806715] kvm_amd: Nested Virtualization enabled
+vm-test-run-treeweave-home-manager-module> machine # [   10.815051] kvm_amd: Nested Paging enabled
+vm-test-run-treeweave-home-manager-module> machine # [   10.821656] kvm_amd: LBR virtualization supported
+vm-test-run-treeweave-home-manager-module> machine # [   10.825774] kvm_amd: Virtual VMLOAD VMSAVE supported
+vm-test-run-treeweave-home-manager-module> machine # [   10.838004] kvm_amd: Virtual GIF supported
+vm-test-run-treeweave-home-manager-module> machine # [   10.847104] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+vm-test-run-treeweave-home-manager-module> machine # [   10.867103] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+vm-test-run-treeweave-home-manager-module> machine # [   10.869073] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+vm-test-run-treeweave-home-manager-module> machine # [   10.873948] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+vm-test-run-treeweave-home-manager-module> machine # [   10.875464] cfg80211: failed to load regulatory.db
+vm-test-run-treeweave-home-manager-module> machine # [   10.670319] hm-activate-alice[731]: installing 'home-manager-path'
+vm-test-run-treeweave-home-manager-module> machine # [   10.674387] nix-daemon[556]: accepted connection from pid 731, user alice
+vm-test-run-treeweave-home-manager-module> machine # [   10.917252] EDAC MC: Ver: 3.0.0
+vm-test-run-treeweave-home-manager-module> machine # [   10.972349] 8021q: adding VLAN 0 to HW filter on device eth0
+vm-test-run-treeweave-home-manager-module> machine # [   10.734846] dhcpcd[723]: eth0: waiting for carrier
+vm-test-run-treeweave-home-manager-module> machine # [   10.758677] hm-activate-alice[731]: building '/nix/store/4lvybsrflzwy1ywvk1pvyzf2blgfpwgd-user-environment.drv'...
+vm-test-run-treeweave-home-manager-module> machine # [   10.762297] dhcpcd[723]: libudev: received NULL device
+vm-test-run-treeweave-home-manager-module> machine # [   10.763570] dhcpcd[723]: libudev: received NULL device
+vm-test-run-treeweave-home-manager-module> machine # [   10.765888] dhcpcd[723]: eth0: carrier acquired
+vm-test-run-treeweave-home-manager-module> machine # [   10.778511] dhcpcd[723]: DUID 00:01:00:01:32:a4:a7:07:52:54:00:12:34:56
+vm-test-run-treeweave-home-manager-module> machine # [   10.781301] dhcpcd[723]: eth0: IAID 00:12:34:56
+vm-test-run-treeweave-home-manager-module> machine # [   10.782425] dhcpcd[723]: eth0: adding address fe80::5054:ff:fe12:3456
+vm-test-run-treeweave-home-manager-module> machine # [   10.792535] systemd-vconsole-setup[736]: Configuration of first virtual console was skipped, ignoring remaining ones.
+vm-test-run-treeweave-home-manager-module> machine # [   10.798962] systemd[1]: Finished Virtual Console Setup.
+vm-test-run-treeweave-home-manager-module> machine # [   10.809827] hm-activate-alice[495]: Activating linkGeneration
+vm-test-run-treeweave-home-manager-module> machine # [   10.813488] hm-activate-alice[495]: Creating home file links in /home/alice
+vm-test-run-treeweave-home-manager-module> machine # [   10.903932] hm-activate-alice[495]: Activating onFilesChange
+vm-test-run-treeweave-home-manager-module> machine # [   10.908556] hm-activate-alice[495]: Activating reloadSystemd
+vm-test-run-treeweave-home-manager-module> machine # [   10.948278] systemd[627]: Created slice User Core Session Slice.
+vm-test-run-treeweave-home-manager-module> machine # [   10.951873] systemd[627]: Starting D-Bus User Message Bus...
+vm-test-run-treeweave-home-manager-module> machine # [   10.989223] dbus-broker-launch[792]: Ignoring duplicate name 'org.freedesktop.import1' in service file '/nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/dbus-1/services/org.freedesktop.import1.service'
+vm-test-run-treeweave-home-manager-module> machine # [   10.994885] dbus-broker-launch[792]: Ignoring duplicate name 'org.freedesktop.machine1' in service file '/nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/dbus-1/services/org.freedesktop.machine1.service'
+vm-test-run-treeweave-home-manager-module> machine # [   10.999418] dbus-broker-launch[792]: Policy to allow eavesdropping in /etc/dbus-1/session.conf +27: Eavesdropping is deprecated and ignored
+vm-test-run-treeweave-home-manager-module> machine # [   11.001941] dbus-broker-launch[792]: Policy to allow eavesdropping in /etc/dbus-1/session.conf +29: Eavesdropping is deprecated and ignored
+vm-test-run-treeweave-home-manager-module> machine # [   11.004714] dbus-broker-launch[792]: Ignoring duplicate name 'org.freedesktop.portable1' in service file '/nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/dbus-1/services/org.freedesktop.portable1.service'
+vm-test-run-treeweave-home-manager-module> machine # [   11.008708] dbus-broker-launch[792]: Ignoring duplicate name 'org.freedesktop.systemd1' in service file '/nix/store/87zj5c8h0yig14j52qf2nph7nl0bckx3-system-path/share/dbus-1/services/org.freedesktop.systemd1.service'
+vm-test-run-treeweave-home-manager-module> machine # [   11.013283] systemd[627]: Started D-Bus User Message Bus.
+vm-test-run-treeweave-home-manager-module> machine # [   11.016436] dbus-broker-launch[792]: Ready
+vm-test-run-treeweave-home-manager-module> machine # [   11.052439] systemd[627]: Reload requested from client PID 789 ('sd-switch')...
+vm-test-run-treeweave-home-manager-module> machine # [   11.054663] systemd[627]: Reloading...
+vm-test-run-treeweave-home-manager-module> machine # [   11.146878] systemd[627]: Reloading finished in 90 ms.
+vm-test-run-treeweave-home-manager-module> machine # [   11.155949] hm-activate-alice[789]: Starting units: treeweave.service
+vm-test-run-treeweave-home-manager-module> machine # [   11.163251] systemd[627]: Started Treeweave Git composition daemon.
+vm-test-run-treeweave-home-manager-module> machine # [   11.224158] nix-daemon[556]: accepted connection from pid 805, user alice
+vm-test-run-treeweave-home-manager-module> machine # [   11.249148] systemd[1]: Finished Home Manager environment for alice.
+vm-test-run-treeweave-home-manager-module> machine # [   11.257270] systemd[1]: Starting Permit User Sessions...
+vm-test-run-treeweave-home-manager-module> machine # [   11.285828] systemd[1]: Finished Permit User Sessions.
+vm-test-run-treeweave-home-manager-module> machine # [   11.293583] systemd[1]: Started Getty on tty1.
+vm-test-run-treeweave-home-manager-module> machine # [   11.297746] systemd[1]: Reached target Login Prompts.
+vm-test-run-treeweave-home-manager-module> machine # [   11.338143] treeweave[804]: treeweave listening on http://127.0.0.1:7419 (cache /home/alice/.cache/treeweave)
+vm-test-run-treeweave-home-manager-module> machine # [   11.491522] dhcpcd[723]: eth0: soliciting a DHCP lease
+vm-test-run-treeweave-home-manager-module> machine # [   11.742848] NET: Registered PF_PACKET protocol family
+vm-test-run-treeweave-home-manager-module> machine # [   11.507467] dhcpcd[723]: eth0: offered 10.0.2.15 from 10.0.2.2
+vm-test-run-treeweave-home-manager-module> machine # [   11.510256] dhcpcd[723]: eth0: probing address 10.0.2.15/24
+vm-test-run-treeweave-home-manager-module> machine: (finished: waiting for unit home-manager-alice.service, in 13.08 seconds)
+vm-test-run-treeweave-home-manager-module> machine: waiting for unit treeweave.service with user alice
+vm-test-run-treeweave-home-manager-module> machine # [   12.116266] su[827]: Successful su for alice by root
+vm-test-run-treeweave-home-manager-module> machine # [   12.124472] su[827]: pam_unix(su:session): session opened for user alice(uid=1000) by (uid=0)
+vm-test-run-treeweave-home-manager-module> machine # [   12.169471] su[827]: pam_unix(su:session): session closed for user alice
+vm-test-run-treeweave-home-manager-module> machine: (finished: waiting for unit treeweave.service with user alice, in 0.10 seconds)
+vm-test-run-treeweave-home-manager-module> machine: waiting for TCP port 7419 on localhost
+vm-test-run-treeweave-home-manager-module> machine # Connection to localhost (127.0.0.1) 7419 port [tcp/*] succeeded!
+vm-test-run-treeweave-home-manager-module> machine: (finished: waiting for TCP port 7419 on localhost, in 0.05 seconds)
+vm-test-run-treeweave-home-manager-module> machine: must succeed: runuser -u alice -- sh -c 'cd ~ && git init -q -b main fixture && cd fixture && echo world > hello && git add hello && git -c user.name=T -c user.email=t@example.org commit -qm hello'
+vm-test-run-treeweave-home-manager-module> machine # [   12.246305] runuser[835]: pam_unix(runuser:session): session opened for user alice(uid=1000) by (uid=0)
+vm-test-run-treeweave-home-manager-module> machine # [   12.382210] runuser[835]: pam_unix(runuser:session): session closed for user alice
+vm-test-run-treeweave-home-manager-module> machine: (finished: must succeed: runuser -u alice -- sh -c 'cd ~ && git init -q -b main fixture && cd fixture && echo world > hello && git add hello && git -c user.name=T -c user.email=t@example.org commit -qm hello', in 0.16 seconds)
+vm-test-run-treeweave-home-manager-module> machine: must succeed: curl -fsS http://127.0.0.1:7419/health | grep -x ok
+vm-test-run-treeweave-home-manager-module> machine: (finished: must succeed: curl -fsS http://127.0.0.1:7419/health | grep -x ok, in 0.06 seconds)
+vm-test-run-treeweave-home-manager-module> machine: must succeed: curl -fsS http://127.0.0.1:7419/v1/repo/fixture/base/main/source.tar.gz | tar xzO source/hello | grep -x world
+vm-test-run-treeweave-home-manager-module> machine: (finished: must succeed: curl -fsS http://127.0.0.1:7419/v1/repo/fixture/base/main/source.tar.gz | tar xzO source/hello | grep -x world, in 0.15 seconds)
+vm-test-run-treeweave-home-manager-module> machine: must succeed: curl -fsS http://127.0.0.1:7419/docs | grep -q 'Treeweave HTTP API'
+vm-test-run-treeweave-home-manager-module> machine: (finished: must succeed: curl -fsS http://127.0.0.1:7419/docs | grep -q 'Treeweave HTTP API', in 0.03 seconds)
+vm-test-run-treeweave-home-manager-module> machine: must succeed: test -d /home/alice/.cache/treeweave/snapshots
+vm-test-run-treeweave-home-manager-module> machine: (finished: must succeed: test -d /home/alice/.cache/treeweave/snapshots, in 0.01 seconds)
+vm-test-run-treeweave-home-manager-module> (finished: run the VM test script, in 13.65 seconds)
+vm-test-run-treeweave-home-manager-module> test script finished in 13.69s
+vm-test-run-treeweave-home-manager-module> cleanup
+vm-test-run-treeweave-home-manager-module> kill QemuMachine (pid 14)
+vm-test-run-treeweave-home-manager-module> machine # qemu-system-x86_64: terminating on signal 15 from pid 8 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+vm-test-run-treeweave-home-manager-module> (finished: cleanup, in 0.12 seconds)
+exit=0

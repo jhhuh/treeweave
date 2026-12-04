@@ -60,8 +60,8 @@ def create_repo(repo):
     return git, commit, root, channel, fork, first, tip, merge
 
 
-def fetch(url, method="GET"):
-    request = urllib.request.Request(url, method=method)
+def fetch(url, method="GET", headers=None):
+    request = urllib.request.Request(url, method=method, headers=headers or {})
     try:
         with urllib.request.urlopen(request, timeout=30) as r:
             return r.status, r.headers, r.read()
@@ -110,6 +110,51 @@ def immutable(headers):
     return link[1:link.index(">")]
 
 
+def wire_checks(base, port, url, pinned):
+    """Headers and guard responses that must survive changes to the router."""
+    key = pinned.split("/")[-2]
+    immutable_cache = "public, max-age=31536000, immutable"
+    files = {
+        url: ("application/gzip", "no-cache"),
+        url.replace("source.tar.gz", "recipe.json"): ("application/json", "no-cache"),
+        pinned: ("application/gzip", immutable_cache),
+        pinned.replace("source.tar.gz", "recipe.json"): ("application/json", immutable_cache),
+    }
+    for u, (mime, cache) in files.items():
+        code, headers, body = fetch(u)
+        assert code == 200, (u, code, body[:200])
+        assert headers["Content-Type"] == mime, (u, headers["Content-Type"])
+        assert headers["Cache-Control"] == cache, (u, headers["Cache-Control"])
+        assert headers["Content-Length"] == str(len(body)), (u, headers["Content-Length"])
+        expected_link = (f'<http://127.0.0.1:{port}/v1/snapshots/{key}/source.tar.gz>; rel="immutable"'
+                         if u == url else None)
+        assert headers["Link"] == expected_link, (u, headers["Link"])
+    for u, status in [(base + "/v1/repo/fixture/base/channel/bad/recipe.json", 400),
+                      (base + "/v1/repo/missing/base/channel/recipe.json", 404),
+                      (base + "/v1/snapshots/" + "0" * 64 + "/recipe.json", 404)]:
+        code, headers, body = fetch(u)
+        assert code == status, (u, code, body)
+        assert headers["Content-Type"] == "text/plain; charset=utf-8", (u, headers["Content-Type"])
+        assert headers["Cache-Control"] == "no-store", (u, headers["Cache-Control"])
+        assert body.endswith(b"\n"), (u, body)
+    assert fetch(url, headers={"Host": "example.org"})[0] == 400
+    assert fetch(url, headers={"Origin": "http://example.org"})[0] == 403
+    assert fetch(url, headers={"Sec-Fetch-Site": "cross-site"})[0] == 403
+    code, headers, body = fetch(url, "POST")
+    assert (code, headers["Allow"], body) == (405, "GET, HEAD", b""), (code, dict(headers), body)
+    for u in [base + "/foo", base + "/v1/repo/fixture/base/channel"]:
+        code, headers, body = fetch(u)
+        assert code == 404 and headers["Content-Type"] == "text/plain; charset=utf-8", (u, code, body)
+        assert b"/docs" in body, body
+    code, headers, page = fetch(base + "/docs")
+    assert code == 200 and headers["Content-Type"] == "text/html;charset=utf-8", (code, dict(headers))
+    page = page.decode()
+    for needle in ["/health", "/v1/snapshots/", "/v1/SOURCE/base/REV", "source.tar.gz", "recipe.json",
+                   "pick/REV", "delta/OLD/TIP", "rebase/OLD/TIP", "pr-delta/N", "from/SOURCE/OP",
+                   "no-cache", "public, max-age=31536000, immutable", "Content-Length"]:
+        assert needle in page, needle
+
+
 def nix(args, store, cache, **opts):
     env = dict(os.environ, XDG_CACHE_HOME=str(cache), NIX_REMOTE=f"local?root={store}")
     return run("nix", "--extra-experimental-features", "nix-command flakes", *args, env=env, **opts)
@@ -155,6 +200,7 @@ def check(tmp, with_nix, executable):
         assert changes == [{"from": fork, "to": first}, {"from": first, "to": tip}]
         assert json.loads(ok(pinned.replace("source.tar.gz", "recipe.json"))[1]) == manifest
         assert fetch(url, "HEAD")[2] == b""
+        wire_checks(base, port, url, pinned)
         for ops in [f"pick/{first}/pick/{tip}", f"delta/{fork}/{tip}", "pr-delta/7"]:
             doc = json.loads(ok(f"{recipe}/{ops}/recipe.json")[1])
             assert doc["tree"] == manifest["tree"], (ops, doc)

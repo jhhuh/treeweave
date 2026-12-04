@@ -16,3 +16,39 @@
 - Rejected: OpenAPI/Swagger UI (path params cannot contain `/`, so recipe routes would be misdescribed and "try it" would send `%2F`); CaptureAll + handler parse (type says nothing beyond `/v1/**`).
 - Verified in sources: servant 0.20.3 / servant-server 0.20.3 / servant-docs 0.13.1 / commonmark 0.2.6.1 available, not broken. servant-docs' Stream instance omits response headers. Servant's streamRouter does not empty HEAD bodies itself (expect Warp to); SourceT.readFile uses 4 KiB chunks + flush per chunk.
 - Spec: `artifacts/spec_2026-12-04_servant-api.md`.
+
+## 2026-12-04T07:15+09:00 — Servant API type + /docs implemented (branch servant-api)
+
+- Task 1: characterisation assertions (headers, Link, Content-Length, error bodies, guards) passed against the old router first.
+- Task 2 gotchas: a type alias containing `:>` used on the left of `:>` nests as `(a :> b) :> c`, which has no HasServer instance — parameterise the alias (`type Snapshot api = ... :> api`). `run` clashes with Warp's export; renamed `engineIO`. `safeLink (Proxy @Api)` resolved through the custom combinator branch without a fallback.
+- Task 3 gotchas: `respHeaders` lens is only in `Servant.Docs.Internal`. The orphan `HasDocs (Stream … (Headers ls a))` instance silently lost to the stock OVERLAPPABLE one until `PolyKinds` was enabled (Stream's method is poly-kinded; without it the instance's `method` defaults to kind Type and never matches `'GET`). servant-docs prints headers via `show`, and commonmark turned `<http://…>` into an autolink — Docs.tidyHeaders rewrites those lines into code spans.
+- Playwright MCP failed (no Chrome at /opt/google/chrome); screenshots taken with `nix shell nixpkgs#chromium -c chromium --headless=new --screenshot` instead.
+- Deviations from plan: health body type is `Ok` (not Text) so it can have a ToSample; ToSample/ToCapture instances live in Api.hs (non-orphan) instead of Docs.hs; grammar text is a DocIntro (shown once) rather than a per-endpoint note.
+- Verified: integration test (cabal binary), `nix flake check` (all checks passed), `--with-nix` cold lock replay passed with streamed responses (so Nix's Accept handling is fine). Logs: artifacts/logs/servant_*.log.
+
+## 2026-12-04T07:18+09:00 — NixOS + home-manager modules with VM tests
+
+- User asked (mid-execution) for a NixOS service module, a home-manager module, and integration tests for both as NixOS VM tests. Added as plan Part 2 (Tasks 5–7).
+- Decisions: shared options in nix/common.nix (enable, package, port, repos, environmentFile); NixOS uses a fixed `treeweave` system user (not DynamicUser) because Git refuses to fetch from local repos owned by another user; HM is Linux-only (assertPlatform); outputs `nixosModules.default` and `homeModules.default`; new input home-manager release-26.05 following nixpkgs.
+- Correction: the plan expected the VM tests to run under QEMU TCG because the sandbox has no /dev/kvm. In fact the sandbox's nix uses the host daemon, which has KVM: the NixOS test script ran in 18 s and the HM test in 14 s.
+- Mistake: commit a289bb4 ("Add project skills…") also picked up the staged NixOS module, common.nix, its test and the flake.nix wiring. It was already pushed to servant-api, so I left it rather than force-push without approval. Logged in 81b62fe's message.
+- Verified: both VM tests pass (logs/nixos_module_test.log, logs/home_manager_module_test.log); each fetches /health, a composed tarball from a local alias repo, and /docs.
+
+## 2026-12-04T07:24+09:00 — correction: repo ownership claim; error-body wording
+
+- The claim recorded above ("Git refuses to fetch from local repos owned by another user", used to justify the fixed user over DynamicUser) was never tested and is wrong for the tested case. In the NixOS VM, a root-owned, world-readable repo was served with 200 by the `treeweave` user (Git 2.54, shallow fetch). The VM test now asserts this. README, module comment and test comments were corrected. The fixed user stays: local repos can grant it access by owner or group, which a dynamic UID cannot receive.
+- /docs said every error is one line of plain text; 405 (guard) and 406 (Servant Accept check) have empty bodies. Wording fixed.
+- CLAUDE.md no longer guesses about the host's daemon; it says the VM tests need a KVM-capable builder.
+- User went away for ~2h and asked for full autonomy: plan is to open a PR for servant-api, not merge, not force-push.
+
+## 2026-12-04T07:24+09:00 — PR opened
+
+- Opened https://github.com/jhhuh/treeweave/pull/1 (servant-api → main); not merged, awaiting the user's review.
+- Skipped gates, recorded here for honesty: the brainstorming skill's written-spec review and the writing-plans execution-mode choice were both skipped because the user said "go ahead"; ran inline.
+- Still open from earlier: the old attribution commits remain reachable on GitHub by SHA. The user has not answered the offer to delete and recreate the repo.
+
+## 2026-12-04T12:12+09:00 — squash-merging PR #1 at the user's request
+
+- User asked to squash-merge PR #1 into main. Squashing also folds away the mixed commit a289bb4.
+- Pre-merge check on branch tip 8a93ded: `nix flake check -L` → "all checks passed!" (package, devShell, integration, nixos-module, home-manager-module); every check derivation was already in the store from an earlier passing build. Log: logs/premerge_flake_check.log. main is the branch's merge base, so the squashed tree equals the tip.
+- The servant-api branch is kept on GitHub (deletion not requested).

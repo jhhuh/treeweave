@@ -7,9 +7,10 @@ synopsis: Serve Git source archives assembled from branches, commits and pull re
 executable treeweave
   main-is: Main.hs
   hs-source-dirs: app
-  other-modules: Recipe, Engine
+  other-modules: Recipe, Engine, Api, Docs
   default-language: Haskell2010
   ghc-options: -Wall -O1 -threaded -rtsopts
   build-depends: base >=4.14 && <5, aeson >=2, bytestring, containers,
     cryptohash-sha256, directory, filelock, filepath, http-types, optparse-applicative,
-    process, temporary, text, unix, wai, warp
+    process, temporary, text, unix, wai, warp, http-media, servant, servant-server,
+    commonmark, lens, servant-docs
